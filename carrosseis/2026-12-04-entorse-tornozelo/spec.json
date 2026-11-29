@@ -35,7 +35,8 @@
    "tag": "TORNOZELO",
    "titulo": "Entorse de tornozelo não é ==só uma torcida==",
    "subtitulo": "Por que ela volta e o treino que **reduz a recidiva**.",
-   "altura_degrade": 345
+   "altura_degrade": 345,
+   "gancho": "no fim: teste o seu"
   },
   {
    "tipo": "dado",
@@ -57,7 +58,8 @@
     "escala": 0.5,
     "ox": -35,
     "oy": -5
-   }
+   },
+   "gancho": "quem mais torce?"
   },
   {
    "tipo": "cartoes",
@@ -90,7 +92,8 @@
      "icone": "pessoa"
     }
    ],
-   "fonte_ref": "Doherty et al., <i>Sports Med</i>, 2014"
+   "fonte_ref": "Doherty et al., <i>Sports Med</i>, 2014",
+   "gancho": "3 sinais de alerta"
   },
   {
    "tipo": "linha_do_tempo",
@@ -116,7 +119,8 @@
      "texto": "O tornozelo \"falseia\" e volta a torcer. Coorte com 82 pessoas."
     }
    ],
-   "fonte_ref": "Doherty et al., <i>Am J Sports Med</i>, 2016"
+   "fonte_ref": "Doherty et al., <i>Am J Sports Med</i>, 2016",
+   "gancho": "dá pra evitar?"
   },
   {
    "tipo": "barras",
@@ -140,7 +144,8 @@
     }
    ],
    "texto": "A cada **9 atletas** que fizeram o treino, uma nova entorse foi evitada.",
-   "fonte": "Hupperets et al., <i>BMJ</i>, 2009"
+   "fonte": "Hupperets et al., <i>BMJ</i>, 2009",
+   "gancho": "o que funciona"
   },
   {
    "tipo": "arte",
@@ -154,7 +159,8 @@
    "tag": "REABILITAR",
    "titulo": "Exercício **protege** a volta",
    "texto": "Em 7 ensaios (1.417 pessoas), reabilitar com exercício de equilíbrio e força reduziu a reincidência entre 7 e 12 meses, comparado a só repouso, gelo e compressão.",
-   "fonte_ref": "Bleakley et al., <i>Arch Phys Med Rehabil</i>, 2019"
+   "fonte_ref": "Bleakley et al., <i>Arch Phys Med Rehabil</i>, 2019",
+   "gancho": "agora, o passo a passo"
   },
   {
    "tipo": "numeros",
@@ -190,12 +196,23 @@
     "escala": 0.36,
     "ox": 0,
     "oy": -60
-   }
+   },
+   "gancho": "último: teste comigo"
   },
   {
-   "tipo": "cta",
-   "titulo": "Torceu? **Trate e treine.**",
-   "texto": "Salve para consultar depois e mande para aquele amigo do vôlei que vive torcendo o pé.",
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Já torceu o tornozelo? **Vamos testar o seu.**",
+   "ficha_titulo": "AVALIAÇÃO · TORNOZELO",
+   "ficha_numero": "04/12",
+   "itens": [
+    "**Equilíbrio** num pé só",
+    "**Aterrissagem e salto**",
+    "Plano para **voltar ao esporte** sem medo"
+   ],
+   "palavra": "TORNOZELO",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta · Esp. Biomecânica Aplicada",
    "referencias": "Doherty et al., Sports Med, 2014. Hupperets et al., BMJ, 2009. Doherty et al., Am J Sports Med, 2016. Bleakley et al., Arch Phys Med Rehabil, 2019. Doherty et al., BJSM, 2017. Rivera et al., J Athl Train, 2017."
   }
  ]

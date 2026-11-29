@@ -488,6 +488,72 @@ def s_cta(s, c):
 
 
 # ---------------- Tipos de slide extras (disposições de texto diferentes) ----------------
+_IG = {
+    "curtir": '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>',
+    "comentar": '<path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6A8 8 0 1 1 21 12z"/>',
+    "enviar": '<path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>',
+    "salvar": '<path d="M6 3h12v18l-6-4-6 4z"/>',
+}
+def _ig(nome, cor, size=17):
+    return (f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{cor}" stroke-width="2" '
+            f'stroke-linecap="round" stroke-linejoin="round">{_IG[nome]}</svg>')
+
+def _check_mao(cor):
+    """Visto desenhado à mão (traço irregular), para a ficha de avaliação."""
+    return (f'<svg width="20" height="18" viewBox="0 0 20 18" style="position:absolute;left:1px;top:-4px"><path d="M2.5 9.5 C4 11, 5.5 13, 7.2 15.2 C9.5 10.5, 13 5.5, 18.5 1.8" '
+            f'fill="none" stroke="{cor}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+def s_convite(s, c):
+    """CTA final de avaliação: 'ficha de avaliação' em papel com checklist marcado à mão, carimbo circular
+    com a logo, palavra-chave para o direct, ícones do Instagram e selo de salvar. Fecha o loop aberto pelos ganchos."""
+    titulo = re.sub(r"\*\*(.+?)\*\*", lambda m: f'<span style="color:#0E2422">{m.group(1)}</span>', s["titulo"])
+    itens = ""
+    for it in s["itens"]:
+        itens += (f'<div style="display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed #CFDDDA;">'
+                  f'<div style="position:relative;width:16px;height:16px;border:1.6px solid #9FB3AF;border-radius:4px;flex:none;margin-top:1px">{_check_mao(BD)}</div>'
+                  f'<div style="font-size:12px;line-height:1.3;color:{INK};font-weight:500">{md(it, pal(True))}</div></div>')
+    carimbo = (f'<svg width="92" height="92" viewBox="0 0 92 92" style="position:absolute;right:-14px;top:-30px;transform:rotate(-14deg);opacity:.92">'
+               f'<defs><path id="circC" d="M46,46 m-33,0 a33,33 0 1,1 66,0 a33,33 0 1,1 -66,0"/></defs>'
+               f'<circle cx="46" cy="46" r="43" fill="rgba(242,246,245,.92)" stroke="{BD}" stroke-width="2"/><circle cx="46" cy="46" r="24" fill="none" stroke="{BD}" stroke-width="1.2" stroke-dasharray="2 3"/>'
+               f'<text font-family="Poppins" font-size="8.4" font-weight="700" letter-spacing="1.5" fill="{BD}"><textPath href="#circC">{s.get("carimbo", "LUCAS LINO · FISIOTERAPIA · ")}</textPath></text>'
+               + (f'<image href="{LOGO_S}" x="32" y="32" width="28" height="28"/>' if LOGO_S else "") + '</svg>')
+    perfur = "".join(f'<div style="width:9px;height:9px;border-radius:50%;background:#2E8C80;flex:none"></div>' for _ in range(14))
+    ficha = (f'<div style="position:relative;margin-top:14px;background:{LIGHT_BG};border-radius:12px;padding:16px 18px 10px;transform:rotate(-1.6deg);'
+             f'box-shadow:0 14px 30px rgba(5,30,27,.35),0 2px 6px rgba(5,30,27,.2);">'
+             f'<div style="position:absolute;left:10px;right:10px;top:-4.5px;display:flex;justify-content:space-between">{perfur}</div>'
+             f'<div style="display:flex;justify-content:space-between;align-items:baseline;">'
+             f'<span style="font-size:9px;font-weight:700;letter-spacing:2.4px;color:{BD}">{s.get("ficha_titulo", "FICHA DE AVALIAÇÃO")}</span>'
+             f'<span style="font-size:8.5px;letter-spacing:1px;color:{GRAY};margin-right:62px">{s.get("ficha_numero", "")}</span></div>'
+             f'<div style="font-family:{FONT_SCRIPT};font-size:21px;color:{INK};margin:4px 0 2px;">Paciente: <span style="color:{BD}">{s.get("paciente", "você")}</span></div>'
+             f'{itens}'
+             f'<div style="display:flex;align-items:center;gap:6px;margin-top:9px;font-size:9.5px;color:{GRAY}">'
+             f'<img src="{AVATAR}" style="width:20px;height:20px;border-radius:50%;object-fit:cover"/>'
+             f'<span><b style="color:{INK}">{NOME}</b> · {s.get("credencial", "Fisioterapeuta")}</span></div>'
+             f'{carimbo}</div>')
+    palavra = (f'<div style="display:flex;align-items:center;gap:10px;margin-top:16px;">'
+               f'<div style="width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:none">{_ig("enviar", "#fff", 16)}</div>'
+               f'<div style="font-size:12.5px;line-height:1.35;color:rgba(255,255,255,.9)">{s.get("instrucao_antes", "Me mande a palavra")} '
+               f'<span style="font-family:{FONT_IMPACTO};font-size:17px;letter-spacing:1px;color:#0E2422;background:#fff;padding:1px 8px;border-radius:5px;">{s["palavra"]}</span> '
+               f'{s.get("instrucao_depois", "no direct.")}</div></div>')
+    acoes = (f'<div style="display:flex;align-items:center;gap:12px;margin-top:12px;">' + "".join(_ig(n, "rgba(255,255,255,.85)") for n in ("curtir", "comentar", "enviar")) +
+             f'<span style="flex:1"></span><span style="display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1.4px solid rgba(255,255,255,.7);border-radius:20px;'
+             f'font-size:9px;font-weight:700;letter-spacing:1.2px;color:#fff">{_ig("salvar", "#fff", 12)}{s.get("selo", "SALVE PARA CONSULTAR DEPOIS")}</span></div>')
+    refs = f'<p style="font-size:7.6px;line-height:1.4;color:rgba(255,255,255,0.55);margin-top:10px;">Referências: {s["referencias"]}</p>' if s.get("referencias") else ""
+    return (top_bar(c, s.get("tag", "SUA VEZ"), solid=True) +
+            logo_img(LOGO_S_W, "position:absolute;left:-90px;bottom:40px;width:300px;opacity:.06;") +
+            f'<div style="position:absolute;inset:0;padding:62px 34px 46px 34px;display:flex;flex-direction:column;justify-content:center;">'
+            f'<h2 style="font-family:{FONT_IMPACTO};font-size:{s.get("tamanho", 29)}px;line-height:1.05;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:-.2px">{titulo}</h2>'
+            + ficha + palavra + acoes + refs + '</div>')
+
+def gancho(texto, c):
+    """Gancho de retenção: pílula vertical com frase manuscrita curta (até ~22 caracteres) na coluna da seta,
+    puxando para o próximo slide (abre um "loop" que só fecha mais adiante)."""
+    cor = c["accent"] if c["mode"] != "teal" else "#fff"
+    fundo = "rgba(43,126,115,0.12)" if c["mode"] == "light" else "rgba(108,195,183,0.16)"
+    return (f'<div style="position:absolute;right:10px;top:292px;z-index:9;writing-mode:vertical-rl;font-family:{FONT_SCRIPT};font-weight:700;'
+            f'font-size:18px;line-height:1;color:{cor};background:{fundo};border:1px solid {cor}40;border-radius:16px;padding:10px 4px;'
+            f'white-space:nowrap;max-height:184px;overflow:hidden;">{texto} ↓</div>')
+
 def _xicon(color):
     return f'<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>'
 def _vicon(color):
@@ -721,7 +787,7 @@ def decor(estilo, i, c):
         out += logo_img(LOGO_S_W, "position:absolute;left:-50px;top:40px;width:240px;opacity:.06;")
     return out
 
-TIPOS = dict(capa=s_capa, mito=s_mito, evidencia=s_evidencia, destaque=s_destaque, lista=s_lista, passos=s_passos, cta=s_cta,
+TIPOS = dict(convite=s_convite, capa=s_capa, mito=s_mito, evidencia=s_evidencia, destaque=s_destaque, lista=s_lista, passos=s_passos, cta=s_cta,
              comparacao=s_comparacao, cartoes=s_cartoes, mapa_mental=s_mapa_mental, numeros=s_numeros, dialogo=s_dialogo, arte=s_arte, grade=s_grade, linha_do_tempo=s_linha_do_tempo, citacao=s_citacao, manchete=s_manchete, dado=s_dado, barras=s_barras)
 
 def build_html(spec):
@@ -731,16 +797,16 @@ def build_html(spec):
     _mapa = {"claro": True, "escuro": False, "verde": "teal", "areia": "areia", "marinho": "marinho"}
     bases = []
     for k, sk in enumerate(slides):
-        if sk["tipo"] == "cta":
+        if sk["tipo"] in ("cta", "convite"):
             bases.append("#2B7E73")
         else:
             bases.append(pal(_mapa[sk.get("fundo") or modo_do_estilo(spec.get("estilo", "alternado"), k)])["base"])
     for i, s in enumerate(slides):
         last = i == total - 1
-        if s["tipo"] == "cta":
+        if s["tipo"] in ("cta", "convite"):
             bg = f"background:linear-gradient(165deg, #174F48 0%, {BD} 50%, #4FAEA1 100%);"
             c = pal(False)
-            inner = s_cta(s, c) + progress_bar(i, total, c, "#fff")
+            inner = (s_cta(s, c) if s["tipo"] == "cta" else grao(c, .8) + s_convite(s, c)) + progress_bar(i, total, c, "#fff")
         else:
             modo = s.get("fundo") or modo_do_estilo(spec.get("estilo", "alternado"), i)
             _ALINHAR["v"] = s.get("disposicao", "base")
@@ -762,6 +828,8 @@ def build_html(spec):
             extras += fio_continuo(spec, i, total, c)
             if spec.get("costura"):
                 extras += costura_bordas(bases, i)
+            if s.get("gancho") and not last:
+                extras += gancho(s["gancho"], c)
             inner = (decor(spec.get("estilo", "alternado"), i, c) + extras + TIPOS[s["tipo"]](s, c) +
                      progress_bar(i, total, c, c["fill"] if c["mode"] == "teal" else None) + ("" if last else swipe_arrow(c)))
         out.append(f'<div class="slide" style="{bg}">{inner}</div>')

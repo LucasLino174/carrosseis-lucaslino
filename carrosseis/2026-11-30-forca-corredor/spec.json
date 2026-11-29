@@ -34,7 +34,8 @@
    "subtitulo": "O que as meta-análises mostram sobre **lesão, alongamento e desempenho**.",
    "escala_arte": 1.35,
    "x_arte": 30,
-   "y_arte": -10
+   "y_arte": -10,
+   "gancho": "no fim: seu plano"
   },
   {
    "tipo": "dado",
@@ -46,7 +47,8 @@
    "anel": 32,
    "titulo": "Com treino de força, as lesões esportivas caíram para **menos de um terço**",
    "texto": "26.610 participantes em ensaios clínicos. Atenção: esportes variados, **não só corrida**.",
-   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014"
+   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014",
+   "gancho": "e o alongamento?"
   },
   {
    "tipo": "barras",
@@ -75,7 +77,8 @@
     }
    ],
    "texto": "Lesões por sobrecarga também caíram quase pela metade com programas de exercício.",
-   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014"
+   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014",
+   "gancho": "quem se machuca mais?"
   },
   {
    "tipo": "arte",
@@ -89,7 +92,8 @@
    "tag": "QUEM SE MACHUCA",
    "titulo": "Iniciante se machuca **mais**",
    "texto": "Iniciantes: **17,8 lesões a cada 1000 h** de corrida. Corredores recreativos: **7,7**. O corpo precisa de tempo e preparo para a carga.",
-   "fonte_ref": "Videbæk et al., <i>Sports Med</i>, 2015"
+   "fonte_ref": "Videbæk et al., <i>Sports Med</i>, 2015",
+   "gancho": "e a musculação?"
   },
   {
    "tipo": "dialogo",
@@ -101,7 +105,8 @@
    "quem_b": "A ciência diz",
    "fala_b": "O treino de força melhorou a **economia de corrida em 2% a 8%** e não piorou a composição corporal.",
    "texto": "Revisão com 24 estudos em corredores de meio-fundo e fundo (o ganho nem sempre apareceu).",
-   "fonte_ref": "Blagrove et al., <i>Sports Med</i>, 2018"
+   "fonte_ref": "Blagrove et al., <i>Sports Med</i>, 2018",
+   "gancho": "quanto treinar?"
   },
   {
    "tipo": "manchete",
@@ -122,7 +127,8 @@
     "escala": 0.85,
     "ox": -30,
     "oy": -90
-   }
+   },
+   "gancho": "agora, o passo a passo"
   },
   {
    "tipo": "numeros",
@@ -147,7 +153,7 @@
      "texto": "Mais volume e intensidade se associaram a menos lesão. Suba a carga com calma."
     }
    ],
-   "texto": "Dor que não passa merece avaliação de um fisioterapeuta.",
+   "texto": "Dor que não passa? **O último slide é para você.**",
    "modelo": {
     "ilustracao": "tornozelo",
     "x": 236,
@@ -157,12 +163,23 @@
     "escala": 0.42,
     "ox": 10,
     "oy": -70
-   }
+   },
+   "gancho": "falta 1: avaliação"
   },
   {
-   "tipo": "cta",
-   "titulo": "Corredor forte **corre mais tempo.**",
-   "texto": "Salve para montar seu treino e mande para aquele amigo que só corre e nunca fortalece.",
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Quer correr mais **sem parar por lesão?**",
+   "ficha_titulo": "AVALIAÇÃO · CORREDOR",
+   "ficha_numero": "30/11",
+   "itens": [
+    "Histórico de lesões e **volume de treino**",
+    "Testes de **força** e controle de movimento",
+    "Plano de fortalecimento para a **sua rotina**"
+   ],
+   "palavra": "CORRIDA",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta · Esp. Biomecânica Aplicada",
    "referencias": "Lauersen et al., BJSM, 2014. Lauersen et al., BJSM, 2018. Videbæk et al., Sports Med, 2015. van Gent et al., BJSM, 2007. Blagrove et al., Sports Med, 2018."
   }
  ]
