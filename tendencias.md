@@ -1,6 +1,6 @@
 # Tendências de busca (Google Trends) e sazonalidade
 
-Atualizado por tarefa semanal (sábado) no navegador do computador do Lucas. Região: Bahia (BR-BA); dados de Ilhéus/Itabuna isolados costumam ser escassos no Trends, então usar Bahia e, quando houver dado, a microrregião Ilhéus-Itabuna.
+Atualizado por tarefa semanal (sábado) no navegador do computador do Lucas. Região: Bahia (BR-BA). Testado em 29/11/2026: o Google Trends **não tem dado por cidade** para Ilhéus/Itabuna (nem para "fisioterapia" em 5 anos, mesmo com "incluir regiões com baixo volume"); o menor recorte confiável é o estado. A série de 5 anos (2021–2026) confirma o padrão sazonal todo ano: queda forte na semana do Natal/Ano-Novo e na semana do São João, retomada em janeiro, pico em março e agosto/setembro.
 
 ## Leitura de 29/11/2026 (Bahia, últimos 12 meses, índice 0–100 relativo)
 - "fisioterapia" domina; "dor nas costas" é o sintoma mais buscado (~1/3 de "fisioterapia"), bem acima de "dor no joelho", "hérnia de disco" e "tendinite" (~10–17).
