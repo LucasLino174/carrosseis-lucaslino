@@ -43,6 +43,9 @@ O Lucas não quer feed monótono: **cada carrossel precisa ter um design diferen
 - Varie também a ilustração da capa.
 - Logo: `pipeline/assets/logo_*.png` (colorida e `_branco`). Já entra na capa (símbolo discreto) e no CTA.
 
+## Tendências e sazonalidade (pedido do Lucas em 29/11/2026)
+Antes de escrever cada post, leia `tendencias.md` (atualizado todo sábado por uma tarefa que abre o Google Trends no navegador do computador do Lucas). Use os termos mais buscados na Bahia para o **gancho da capa, o título e a 1ª linha da legenda** (palavras que o paciente digita, ex.: "dor nas costas" em vez de "lombalgia") e ajuste o ângulo à época do ano conforme o calendário sazonal. Pode propor ao Lucas trocar a ordem dos temas da fila para casar com a sazonalidade, mas não troque sozinho tema já aprovado. A ciência continua obrigatória: tendência escolhe o tema e as palavras, o PubMed sustenta o conteúdo.
+
 ## Identidade visual (não mudar sem o Lucas pedir)
 Verde-água `#6CC3B7` (claro `#A6DDD5`, escuro `#2B7E73`), fundo claro `#F2F6F5`, fundo escuro `#111718`, brancos e cinzas, fonte Poppins. Topo de cada slide: foto redonda + @lucaslino.fisio + etiqueta. Barra de progresso embaixo, seta à direita (exceto no último), CTA em degradê verde-água. Tudo isso já está em `pipeline/build.py`.
 
