@@ -407,6 +407,9 @@ def s_capa(s, c):
     dark = c["mode"] != "light"
     bgc = c.get("base", DARK_BG if dark else LIGHT_BG)
     art = mod.cover_svg(B, BD, bgc)
+    if s.get("escala_arte") or s.get("x_arte") or s.get("y_arte"):   # amplia/desloca a arte 3D (sangra para fora do quadro)
+        art = (f'<div style="position:absolute;inset:0;transform:translate({s.get("x_arte", 0)}px,{s.get("y_arte", 0)}px) '
+               f'scale({s.get("escala_arte", 1)});transform-origin:{s.get("origem_arte", "50% 30%")};">{art}</div>')
     layout = s.get("layout", "base")
     titulo = re.sub(r"==(.+?)==", lambda m: f'<span style="background:{B};color:{INK};padding:0 6px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;">{m.group(1)}</span>', s["titulo"])
     tcol = "#fff" if dark else INK
@@ -424,7 +427,7 @@ def s_capa(s, c):
     marca = logo_img(LOGO_S_W if dark else LOGO_S, "position:absolute;right:30px;bottom:56px;width:30px;opacity:.55;z-index:6") if s.get("marca", True) else ""
     if layout == "topo":
         return (f'<div style="position:absolute;inset:0;transform:translateY({s.get("deslocamento_arte", 120)}px)">{art}</div>' + top_bar(c, s.get("tag", "")) +
-                f'<div style="position:absolute;left:0;right:0;top:0;height:270px;background:linear-gradient(to bottom,{bgc} 58%,rgba({rgb},0));"></div>'
+                f'<div style="position:absolute;left:0;right:0;top:0;height:{s.get("altura_degrade", 270)}px;background:linear-gradient(to bottom,{bgc} 58%,rgba({rgb},0));"></div>'
                 f'<div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(to top,{bgc},rgba({rgb},0));"></div>'
                 f'<div style="position:absolute;left:36px;right:48px;top:66px;">{titulo_html}</div>' + marca)
     return (art + top_bar(c, s.get("tag", "")) +
@@ -645,6 +648,8 @@ def s_arte(s, c):
     rgb = ",".join(str(int(bgc[k:k+2], 16)) for k in (1, 3, 5))
     fade = (f'<div style="position:absolute;left:0;right:0;bottom:0;height:230px;background:linear-gradient(to top,{bgc} 55%,rgba({rgb},0));z-index:4"></div>'
             if s.get("degrade_base", True) else "")
+    if s.get("degrade_topo", True):   # mantém o @ e a etiqueta legíveis quando a arte sangra pelo topo
+        fade += f'<div style="position:absolute;left:0;right:0;top:0;height:86px;background:linear-gradient(to bottom,rgba({rgb},.92) 30%,rgba({rgb},0));z-index:4"></div>'
     return (f'<div style="position:absolute;inset:0;transform:translate({dx}px,{dy}px) scale({esc});transform-origin:{s.get("origem","60% 35%")};">{art}</div>' + fade + top_bar(c, s.get("tag", "")) + body_wrap(
         f'<h2 style="{_fonte_css(s.get("tipografia"), s.get("tamanho", 30))}color:{c["title"]};{"text-transform:uppercase;" if s.get("tipografia")=="impacto" else ""}">{md(s["titulo"], c)}</h2>' + para(s.get("texto"), c, 10) + source(s.get("fonte_ref"), c)))
 

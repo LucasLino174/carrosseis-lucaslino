@@ -1,0 +1,202 @@
+{
+ "titulo": "Entorse de tornozelo não é só uma torcida",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Entorse de tornozelo não é só uma torcida.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 5,
+   "tipo": "palavra",
+   "texto": "DE NOVO",
+   "cor": "#6CC3B7",
+   "x": 130,
+   "y": 372,
+   "tamanho": 105,
+   "opacidade": 0.24
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "tornozelo",
+   "layout": "topo",
+   "deslocamento_arte": 150,
+   "escala_arte": 1.1,
+   "origem_arte": "45% 50%",
+   "tipografia": "impacto",
+   "tamanho": 42,
+   "tag": "TORNOZELO",
+   "titulo": "Entorse de tornozelo não é ==só uma torcida==",
+   "subtitulo": "Por que ela volta e o treino que **reduz a recidiva**.",
+   "altura_degrade": 345
+  },
+  {
+   "tipo": "dado",
+   "fundo": "marinho",
+   "disposicao": "base",
+   "tag": "O RISCO",
+   "numero": "33%",
+   "unidade": "torceram de novo",
+   "anel": 33,
+   "titulo": "Um em cada três atletas torceu o tornozelo de novo em até 1 ano",
+   "texto": "Grupo que recebeu só o cuidado usual, num ensaio com 522 atletas com entorse recente.",
+   "fonte": "Hupperets et al., <i>BMJ</i>, 2009",
+   "modelo": {
+    "ilustracao": "perna_corredor",
+    "x": 0,
+    "y": 48,
+    "w": 130,
+    "h": 260,
+    "escala": 0.5,
+    "ox": -35,
+    "oy": -5
+   }
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "escuro",
+   "tag": "QUEM MAIS TORCE",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "escada": false,
+   "titulo": "Quem **mais torce**",
+   "itens": [
+    {
+     "titulo": "Entorse lateral",
+     "texto": "O pé vira para dentro e estira os ligamentos de fora. É **o tipo mais comum**.",
+     "chip": "#1",
+     "chip_texto": "MAIS COMUM",
+     "icone": "articulacao"
+    },
+    {
+     "titulo": "Esportes de quadra",
+     "texto": "Vôlei, basquete e futsal têm a **maior incidência** de entorse.",
+     "chip": "↑",
+     "chip_texto": "INCIDÊNCIA",
+     "icone": "alvo"
+    },
+    {
+     "titulo": "Mulheres",
+     "texto": "Risco maior que o dos homens: **13,6 vs 6,9** entorses a cada 1000 exposições.",
+     "chip": "2x",
+     "chip_texto": "APROX.",
+     "icone": "pessoa"
+    }
+   ],
+   "fonte_ref": "Doherty et al., <i>Sports Med</i>, 2014"
+  },
+  {
+   "tipo": "linha_do_tempo",
+   "fundo": "marinho",
+   "disposicao": "topo",
+   "tag": "SINAIS DE ALERTA",
+   "preencher": true,
+   "titulo": "O que previu instabilidade **depois da 1ª entorse**",
+   "itens": [
+    {
+     "marco": "2 SEMANAS",
+     "titulo": "Não conseguir aterrissar num pé só",
+     "texto": "Nem fazer um salto vertical com queda."
+    },
+    {
+     "marco": "6 MESES",
+     "titulo": "Equilíbrio e função ainda piores",
+     "texto": "Menor alcance no teste de equilíbrio dinâmico e mais limitação no dia a dia."
+    },
+    {
+     "marco": "12 MESES",
+     "titulo": "Instabilidade crônica",
+     "texto": "O tornozelo \"falseia\" e volta a torcer. Coorte com 82 pessoas."
+    }
+   ],
+   "fonte_ref": "Doherty et al., <i>Am J Sports Med</i>, 2016"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "O TREINO FUNCIONA",
+   "rotulo": "NOVA ENTORSE EM 1 ANO",
+   "titulo": "8 semanas de treino em casa: **35% menos recidiva**",
+   "itens": [
+    {
+     "rotulo": "Só o cuidado usual",
+     "valor": 33,
+     "texto": "33%",
+     "cor": "coral"
+    },
+    {
+     "rotulo": "+ treino proprioceptivo",
+     "valor": 22,
+     "texto": "22%",
+     "cor": "verde"
+    }
+   ],
+   "texto": "A cada **9 atletas** que fizeram o treino, uma nova entorse foi evitada.",
+   "fonte": "Hupperets et al., <i>BMJ</i>, 2009"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "aquiles",
+   "escala": 1.35,
+   "x": 0,
+   "y": -70,
+   "fundo": "marinho",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "REABILITAR",
+   "titulo": "Exercício **protege** a volta",
+   "texto": "Em 7 ensaios (1.417 pessoas), reabilitar com exercício de equilíbrio e força reduziu a reincidência entre 7 e 12 meses, comparado a só repouso, gelo e compressão.",
+   "fonte_ref": "Bleakley et al., <i>Arch Phys Med Rehabil</i>, 2019"
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Torceu? E agora",
+   "itens": [
+    {
+     "titulo": "Mexa cedo",
+     "texto": "Mobilização precoce tem **evidência forte** para dor, inchaço e função."
+    },
+    {
+     "titulo": "Equilíbrio e força",
+     "texto": "Treino neuromuscular reduz a chance de **torcer de novo**."
+    },
+    {
+     "titulo": "Proteja a volta",
+     "texto": "Órtese (tornozeleira) tem evidência forte para prevenir a recidiva."
+    }
+   ],
+   "texto": "Ultrassom: evidência insuficiente. Dor ou instabilidade que persiste: procure avaliação.",
+   "fonte_ref": "Doherty et al., <i>Br J Sports Med</i>, 2017",
+   "modelo": {
+    "ilustracao": "braco",
+    "x": 250,
+    "y": 46,
+    "w": 170,
+    "h": 96,
+    "escala": 0.36,
+    "ox": 0,
+    "oy": -60
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Torceu? **Trate e treine.**",
+   "texto": "Salve para consultar depois e mande para aquele amigo do vôlei que vive torcendo o pé.",
+   "referencias": "Doherty et al., Sports Med, 2014. Hupperets et al., BMJ, 2009. Doherty et al., Am J Sports Med, 2016. Bleakley et al., Arch Phys Med Rehabil, 2019. Doherty et al., BJSM, 2017. Rivera et al., J Athl Train, 2017."
+  }
+ ]
+}

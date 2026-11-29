@@ -1,0 +1,193 @@
+{
+ "titulo": "Agulhamento a seco: o que a ciência realmente mostra",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Agulhamento a seco: o que a ciência realmente mostra.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 4,
+   "tipo": "palavra",
+   "texto": "AGULHA",
+   "cor": "#6CC3B7",
+   "x": -40,
+   "y": 54,
+   "tamanho": 150,
+   "opacidade": 0.38
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "fibra_agulha",
+   "layout": "topo",
+   "deslocamento_arte": 108,
+   "tipografia": "impacto",
+   "tamanho": 36,
+   "tag": "AGULHAMENTO",
+   "titulo": "Agulhamento a seco: o que a ciência ==realmente== mostra",
+   "subtitulo": "Alívio de curto prazo, melhor **junto com exercício**. Sem milagre.",
+   "fundo": "claro",
+   "escala_arte": 1.3,
+   "origem_arte": "55% 55%"
+  },
+  {
+   "tipo": "cartoes",
+   "tag": "O RESUMO",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "fundo": "claro",
+   "escada": false,
+   "preencher": false,
+   "titulo": "O que a revisão **encontrou**",
+   "itens": [
+    {
+     "titulo": "Curto prazo: menos dor",
+     "texto": "Menos dor até 12 semanas vs. nada, placebo ou outros tratamentos (evidência muito baixa a moderada).",
+     "chip": "≤12",
+     "chip_texto": "SEMANAS",
+     "icone": "check"
+    },
+    {
+     "titulo": "Longo prazo: sem prova",
+     "texto": "Entre 6 e 12 meses, a diferença **não foi significativa**.",
+     "chip": "?",
+     "chip_texto": "6–12 MESES",
+     "icone": "relogio"
+    },
+    {
+     "titulo": "Função: depende",
+     "texto": "Melhor que placebo, mas **igual** a outras técnicas de fisioterapia.",
+     "chip": "=",
+     "chip_texto": "OUTRAS TÉCNICAS",
+     "icone": "pulso"
+    }
+   ],
+   "fonte_ref": "Gattie et al., <i>JOSPT</i>, 2017"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "braco",
+   "escala": 0.95,
+   "x": 80,
+   "y": -100,
+   "fundo": "areia",
+   "tipografia": "serifa",
+   "tamanho": 34,
+   "tag": "OMBRO",
+   "titulo": "No ombro: alívio **pequeno e rápido**",
+   "texto": "Em 6 ensaios, a dor caiu cerca de **meio ponto** (escala de 0 a 10), só a curto prazo. A incapacidade melhorou mais, mas com evidência de baixa qualidade.",
+   "fonte_ref": "Navarro-Santana et al., <i>Phys Ther</i>, 2021"
+  },
+  {
+   "tipo": "manchete",
+   "fundo": "escuro",
+   "disposicao": "base",
+   "tag": "O PONTO-CHAVE",
+   "tipografia": "serifa",
+   "tamanho": 40,
+   "titulo": "Agulha **com** exercício, não no lugar dele.",
+   "texto": "Em 8 ensaios (538 pessoas com dor no ombro), somar o agulhamento ao tratamento conservador foi melhor do que o tratamento sozinho. Metade dos estudos tinha risco de viés.",
+   "fonte": "Griswold et al., <i>Pain Med</i>, 2023",
+   "modelo": {
+    "ilustracao": "perna_corredor",
+    "x": 226,
+    "y": 46,
+    "w": 210,
+    "h": 170,
+    "escala": 0.5,
+    "ox": -10,
+    "oy": -40
+   }
+  },
+  {
+   "tipo": "mapa_mental",
+   "fundo": "claro",
+   "disposicao": "topo",
+   "tag": "ONDE FOI ESTUDADO",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "altura": 330,
+   "titulo": "Além do ombro",
+   "centro": "PONTO-GATILHO",
+   "centro_modelo": {
+    "ilustracao": "coluna",
+    "escala": 0.42,
+    "ox": -40,
+    "oy": -40
+   },
+   "itens": [
+    {
+     "titulo": "Pescoço",
+     "texto": "14 ensaios: melhora a curto e médio prazo.",
+     "icone": "pessoa"
+    },
+    {
+     "titulo": "Cotovelo",
+     "texto": "17 ensaios: dor menor na 1ª semana.",
+     "icone": "articulacao"
+    },
+    {
+     "titulo": "Lombar",
+     "texto": "Poucos estudos; faltam dados de longo prazo.",
+     "icone": "alerta"
+    },
+    {
+     "titulo": "Atleta overhead",
+     "texto": "6 estudos: alívio rápido; sem consenso de dose.",
+     "icone": "alvo"
+    }
+   ],
+   "fonte_ref": "Hernández-Secorún, 2023; Ma, 2024; Dach, 2023; Demeco, 2024"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "areia",
+   "disposicao": "centro",
+   "tag": "SEGURANÇA",
+   "numero": "0",
+   "unidade": "eventos graves",
+   "anel": 100,
+   "titulo": "Em 7.629 sessões feitas por fisioterapeutas treinados",
+   "texto": "Eventos leves foram comuns (19%): **hematoma, sangramento e dor na hora**. Por isso a técnica exige formação e avaliação.",
+   "fonte": "Brady et al., <i>J Man Manip Ther</i>, 2014"
+  },
+  {
+   "tipo": "linha_do_tempo",
+   "fundo": "claro",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "preencher": true,
+   "titulo": "Como o agulhamento entra no tratamento",
+   "itens": [
+    {
+     "marco": "AVALIAÇÃO",
+     "titulo": "Entender a sua dor",
+     "texto": "A técnica é uma ferramenta, não o tratamento inteiro."
+    },
+    {
+     "marco": "JANELA DE ALÍVIO",
+     "titulo": "Diminuir a dor a curto prazo",
+     "texto": "O efeito mais consistente nos estudos é rápido e temporário."
+    },
+    {
+     "marco": "O QUE FICA",
+     "titulo": "Exercício e carga progressiva",
+     "texto": "É o que constrói capacidade e mantém o resultado."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Agulha alivia. **Exercício resolve.**",
+   "texto": "Salve para consultar depois e mande para quem acha que uma sessão de agulha resolve tudo.",
+   "referencias": "Gattie et al., JOSPT, 2017. Navarro-Santana et al., Phys Ther, 2021. Griswold et al., Pain Med, 2023. Demeco et al., Sports, 2024. Brady et al., J Man Manip Ther, 2014. Hernández-Secorún et al., Pain Res Manag, 2023. Ma et al., Arch Phys Med Rehabil, 2024. Dach & Ferreira, Arq Neuropsiquiatr, 2023."
+  }
+ ]
+}

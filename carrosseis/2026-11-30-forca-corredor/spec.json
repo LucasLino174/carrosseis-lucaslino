@@ -1,0 +1,169 @@
+{
+ "titulo": "Treino de força é o seguro do corredor",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Treino de força é o seguro do corredor.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 5,
+   "tipo": "palavra",
+   "texto": "FORÇA",
+   "cor": "#6CC3B7",
+   "y": 70,
+   "tamanho": 210,
+   "opacidade": 0.32,
+   "x": -70
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "perna_corredor",
+   "layout": "base",
+   "tipografia": "impacto",
+   "tamanho": 46,
+   "tag": "CORRIDA",
+   "titulo": "Treino de força é o ==seguro== do corredor",
+   "subtitulo": "O que as meta-análises mostram sobre **lesão, alongamento e desempenho**.",
+   "escala_arte": 1.35,
+   "x_arte": 30,
+   "y_arte": -10
+  },
+  {
+   "tipo": "dado",
+   "fundo": "marinho",
+   "disposicao": "centro",
+   "tag": "O NÚMERO",
+   "numero": "&lt;1/3",
+   "unidade": "do risco de lesão",
+   "anel": 32,
+   "titulo": "Com treino de força, as lesões esportivas caíram para **menos de um terço**",
+   "texto": "26.610 participantes em ensaios clínicos. Atenção: esportes variados, **não só corrida**.",
+   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014"
+  },
+  {
+   "tipo": "barras",
+   "disposicao": "topo",
+   "tag": "COMPARANDO",
+   "rotulo": "REDUÇÃO DO RISCO DE LESÃO",
+   "titulo": "Alongar não protegeu. **Fortalecer, sim.**",
+   "itens": [
+    {
+     "rotulo": "Alongamento",
+     "valor": 4,
+     "texto": "sem efeito",
+     "cor": "coral"
+    },
+    {
+     "rotulo": "Propriocepção (equilíbrio)",
+     "valor": 45,
+     "texto": "−45%",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "Treino de força",
+     "valor": 68,
+     "texto": "−68%",
+     "cor": "verde"
+    }
+   ],
+   "texto": "Lesões por sobrecarga também caíram quase pela metade com programas de exercício.",
+   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2014"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "aquiles",
+   "escala": 1.45,
+   "x": 10,
+   "y": -40,
+   "fundo": "escuro",
+   "tipografia": "impacto",
+   "tamanho": 36,
+   "tag": "QUEM SE MACHUCA",
+   "titulo": "Iniciante se machuca **mais**",
+   "texto": "Iniciantes: **17,8 lesões a cada 1000 h** de corrida. Corredores recreativos: **7,7**. O corpo precisa de tempo e preparo para a carga.",
+   "fonte_ref": "Videbæk et al., <i>Sports Med</i>, 2015"
+  },
+  {
+   "tipo": "dialogo",
+   "fundo": "marinho",
+   "disposicao": "base",
+   "tag": "CONVERSA",
+   "quem_a": "O corredor diz",
+   "fala_a": "Musculação vai me deixar pesado e lento.",
+   "quem_b": "A ciência diz",
+   "fala_b": "O treino de força melhorou a **economia de corrida em 2% a 8%** e não piorou a composição corporal.",
+   "texto": "Revisão com 24 estudos em corredores de meio-fundo e fundo (o ganho nem sempre apareceu).",
+   "fonte_ref": "Blagrove et al., <i>Sports Med</i>, 2018"
+  },
+  {
+   "tipo": "manchete",
+   "fundo": "escuro",
+   "disposicao": "base",
+   "tag": "DOSE CERTA",
+   "tipografia": "serifa",
+   "tamanho": 44,
+   "titulo": "Mais força, **menos lesão.**",
+   "texto": "Em 7.738 atletas, cada **10% a mais de volume** de treino de força reduziu o risco de lesão em mais de 4 pontos percentuais.",
+   "fonte": "Lauersen et al., <i>Br J Sports Med</i>, 2018",
+   "modelo": {
+    "ilustracao": "braco",
+    "x": 60,
+    "y": 30,
+    "w": 340,
+    "h": 270,
+    "escala": 0.85,
+    "ox": -30,
+    "oy": -90
+   }
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "marinho",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Como começar",
+   "itens": [
+    {
+     "titulo": "2 a 3 vezes por semana",
+     "texto": "É o que a revisão em corredores recomenda somar ao treino de corrida."
+    },
+    {
+     "titulo": "Varie o estímulo",
+     "texto": "Carga **pesada**, movimentos **explosivos** e **saltos** (pliometria)."
+    },
+    {
+     "titulo": "Progrida aos poucos",
+     "texto": "Mais volume e intensidade se associaram a menos lesão. Suba a carga com calma."
+    }
+   ],
+   "texto": "Dor que não passa merece avaliação de um fisioterapeuta.",
+   "modelo": {
+    "ilustracao": "tornozelo",
+    "x": 236,
+    "y": 50,
+    "w": 180,
+    "h": 84,
+    "escala": 0.42,
+    "ox": 10,
+    "oy": -70
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Corredor forte **corre mais tempo.**",
+   "texto": "Salve para montar seu treino e mande para aquele amigo que só corre e nunca fortalece.",
+   "referencias": "Lauersen et al., BJSM, 2014. Lauersen et al., BJSM, 2018. Videbæk et al., Sports Med, 2015. van Gent et al., BJSM, 2007. Blagrove et al., Sports Med, 2018."
+  }
+ ]
+}

@@ -107,30 +107,36 @@
    "data": "2026-11-30",
    "hora": "19:00",
    "pasta": "carrosseis/2026-11-30-forca-corredor",
-   "status": "pendente",
+   "status": "rascunho",
    "tema": "Treino de força é o seguro do corredor",
    "angulo": "Treino de força reduz lesões esportivas; alongamento não. Conferir: Lauersen et al., BJSM 2014. Conectar com calistenia.",
-   "ilustracao_sugerida": "perna de corredor em vista lateral com músculos em volume"
+   "ilustracao_sugerida": "perna de corredor em vista lateral com músculos em volume",
+   "estilo": "escuro",
+   "layout": "base"
   },
   {
    "id": "agulhamento",
    "data": "2026-12-02",
    "hora": "12:00",
    "pasta": "carrosseis/2026-12-02-agulhamento",
-   "status": "pendente",
+   "status": "rascunho",
    "tema": "Agulhamento a seco: o que a ciência realmente mostra",
    "angulo": "Efeito de curto prazo na dor; melhor combinado com exercício; evidência heterogênea. Conferir revisões sistemáticas recentes. Tema de trabalho apresentado pelo próprio Lucas (ombro de atletas overhead).",
-   "ilustracao_sugerida": "agulha fina entrando em fibra muscular (trapézio/ombro), traço anatômico"
+   "ilustracao_sugerida": "agulha fina entrando em fibra muscular (trapézio/ombro), traço anatômico",
+   "estilo": "editorial",
+   "layout": "topo"
   },
   {
    "id": "entorse-tornozelo",
    "data": "2026-12-04",
    "hora": "12:00",
    "pasta": "carrosseis/2026-12-04-entorse-tornozelo",
-   "status": "pendente",
+   "status": "rascunho",
    "tema": "Entorse de tornozelo não é 'só uma torcida'",
    "angulo": "Recidiva e instabilidade crônica são comuns; treino de equilíbrio/propriocepção reduz recidivas. Conferir: Doherty et al., BJSM 2017 (consenso/meta-análise); diretrizes de entorse lateral.",
-   "ilustracao_sugerida": "tornozelo/pé em vista lateral com ligamento talofibular anterior em verde-água"
+   "ilustracao_sugerida": "tornozelo/pé em vista lateral com ligamento talofibular anterior em verde-água",
+   "estilo": "escuro",
+   "layout": "topo"
   },
   {
    "id": "estalar-as-costas-nao-coloca",

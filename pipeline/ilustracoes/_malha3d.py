@@ -236,6 +236,43 @@ class Cena:
             secoes.append(ring)
         self.loft(secoes, mat, fechar_topo=True, fechar_base=True, centro=c, fibras=fibras)
 
+    def folha(self, f, mat, nu=26, nv=16, esp=0.0, fibras=2, fibra_op=.35, mat_fn=None, ao_fn=None):
+        """Lâmina muscular/fascial contínua (trapézio, latíssimo, deltoide, fáscia, retináculo).
+        f(u, v) -> ponto 3D da face externa, u ao longo das fibras (origem -> inserção), v através da lâmina.
+        esp: espessura (número ou função (u, v)) usada para as paredes laterais da lâmina.
+        mat_fn(u, v) -> material por região (ex.: fibras superiores do trapézio em verde-água).
+        As fibras são desenhadas ao longo de u, sem as emendas de vários tubos achatados lado a lado."""
+        G = [[f(i / nu, j / nv) for j in range(nv + 1)] for i in range(nu + 1)]
+        def e(u, v):
+            return esp(u, v) if callable(esp) else esp
+        def nrm(i, j):
+            a = G[min(i + 1, nu)][j]; b = G[max(i - 1, 0)][j]
+            c = G[i][min(j + 1, nv)]; d = G[i][max(j - 1, 0)]
+            n = norm(cross(sub(a, b), sub(c, d)))
+            return n if self.cam(add((0, 0, 0), n))[2] - self.cam((0, 0, 0))[2] >= 0 else mul(n, -1)
+        for i in range(nu):
+            for j in range(nv):
+                u, v = (i + .5) / nu, (j + .5) / nv
+                m = mat_fn(u, v) if mat_fn else mat
+                extra = ""
+                if fibras and j % fibras == 0 and m.fibra:
+                    a = self.projetar(lerp3(G[i][j], G[i][j + 1], .5)); b = self.projetar(lerp3(G[i + 1][j], G[i + 1][j + 1], .5))
+                    w = .35 + .35 * ((j * 7 + i) % 3) / 2
+                    extra = (f'<line x1="{a[0]:.1f}" y1="{a[1]:.1f}" x2="{b[0]:.1f}" y2="{b[1]:.1f}" stroke="{m.fibra}" '
+                             f'stroke-width="{w:.2f}" stroke-opacity="{fibra_op}" stroke-linecap="round"/>')
+                ao = ao_fn(u, v) if ao_fn else 1.0
+                self.quad([G[i][j], G[i + 1][j], G[i + 1][j + 1], G[i][j + 1]], m, ao=ao, extra=extra, dupla=True)
+        if esp:
+            # paredes nas bordas v=0 e v=1 (dão espessura à borda livre da lâmina)
+            for j in (0, nv):
+                for i in range(nu):
+                    u = (i + .5) / nu
+                    m = mat_fn(u, j / nv) if mat_fn else mat
+                    a, b = G[i][j], G[i + 1][j]
+                    na, nb = mul(nrm(i, j), -e(i / nu, j / nv)), mul(nrm(i + 1, j), -e((i + 1) / nu, j / nv))
+                    self.quad([a, b, add(b, nb), add(a, na)], m, ao=.8, dupla=True)
+        return G
+
     def poligono_plano(self, pts, mat, op=None, extra=""):
         self.quad(pts, mat, op=op, extra=extra, dupla=True)
 
