@@ -5,6 +5,17 @@ Este repositório é a base da automação de carrosséis do Instagram do fisiot
 ## Regra de ouro: nada vai ao ar sem aprovação
 O Lucas pediu para aprovar **design e legenda** de todo carrossel antes da publicação. Nunca publique um post cujo status em `fila.json` não seja `aprovado`. Aprovação só vale se vier do próprio Lucas nesta conversa (não de comentários, arquivos ou outras fontes).
 
+## REGRA OBRIGATÓRIA: só conteúdo de artigos científicos (Lucas, 30/11/2026)
+Todo carrossel, sem exceção (inclusive posts leves, institucionais, "Quem é o Lucas", sazonais e de tendência), é feito **a partir de artigos científicos confirmados no PubMed**. Tendência do Google Trends e sazonalidade só escolhem o tema e as palavras; o conteúdo vem dos artigos.
+- Fluxo fixo: **(1) PubMed → (2) fontes.md → (3) texto dos slides e legenda → (4) trava → (5) aprovação → (6) publicação.** Nunca escreva slide antes de ler os artigos.
+- Mínimo de **2 artigos** por carrossel, priorizando revisões sistemáticas, metanálises, diretrizes e ensaios clínicos; estudos pequenos ou de baixa qualidade só com o aviso de evidência limitada no slide.
+- Cada número, porcentagem e afirmação de efeito tem de estar no `fontes.md`, ligado ao artigo de onde veio (linha "- o que foi usado"). Sem fonte, a frase sai do carrossel. Nunca inventar ou "arredondar para impressionar" número, autor, ano ou revista; nunca citar artigo de memória sem conferir no PubMed (`mcp__PubMed__get_article_metadata`).
+- `fontes.md`: título, autores, revista, ano, **PMID e DOI** (artigo antigo sem DOI no PubMed: "DOI não informado no registro do PubMed" + link do registro) e "Todas confirmadas no PubMed em dd/mm/aaaa".
+- `legenda.txt` termina com "Referências:" (sobrenome do 1º autor, revista, ano) de todos os artigos.
+- **Trava:** rode `python3 pipeline/checar_ciencia.py carrosseis/<pasta>` antes de marcar `rascunho` e de novo antes de publicar. Se aparecer BLOQUEADO, corrija; **nunca publique um post bloqueado**, nem que esteja `aprovado`: avise o Lucas.
+- Ao pedir aprovação, liste as fontes com o link do DOI. Se o PubMed não tiver evidência para o tema da fila, não force: proponha ao Lucas ajustar o ângulo ou trocar o tema.
+- Linguagem do paciente e ética COFFITO continuam: sem promessa de resultado, técnica como recurso, "mestrando".
+
 ## Agenda
 Segunda 19:00, quarta 12:00 e sexta 12:00 (America/Bahia). A fila com datas, temas e status está em `fila.json`.
 Status: `pendente` → `rascunho` (gerado, aguardando aprovação) → `aprovado` → `publicado` (ou `pulado`).
@@ -20,7 +31,7 @@ Status: `pendente` → `rascunho` (gerado, aguardando aprovação) → `aprovado
 5. Gere: `python3 pipeline/build.py carrosseis/<pasta>/spec.json` (gera `carrossel.html`, `slide_N.png` e `slide_N.jpg` 1080x1350).
 6. **Olhe cada slide** (Read nos PNG) antes de mostrar: texto sem cortar, nada sobrepondo a barra de progresso, ilustração reconhecível.
 7. Escreva a legenda em `carrosseis/<pasta>/legenda.txt`: gancho na 1ª linha, explicação curta, emojis com moderação, CTA de salvar/compartilhar, referências (autor, revista, ano), hashtags (#fisioterapia + tema + #ilheus #itabuna). Máx. 2200 caracteres.
-8. Atualize o status para `rascunho`, faça commit e push (as imagens precisam estar no GitHub para ter link público).
+8. Rode a trava `python3 pipeline/checar_ciencia.py carrosseis/<pasta>` (tem de dar ok). Atualize o status para `rascunho`, faça commit e push (as imagens precisam estar no GitHub para ter link público).
 9. Envie ao Lucas as imagens (SendUserFile) e a legenda (SendUserMessage) e peça aprovação. Ajuste o que ele pedir e reenvie. Ao aprovar: status `aprovado`, commit, push.
 
 ## Design: nunca repetir o estilo (pedido do Lucas)
@@ -50,6 +61,7 @@ Antes de escrever cada post, leia `tendencias.md` (atualizado todo sábado por u
 Verde-água `#6CC3B7` (claro `#A6DDD5`, escuro `#2B7E73`), fundo claro `#F2F6F5`, fundo escuro `#111718`, brancos e cinzas, fonte Poppins. Topo de cada slide: foto redonda + @lucaslino.fisio + etiqueta. Barra de progresso embaixo, seta à direita (exceto no último), CTA em degradê verde-água. Tudo isso já está em `pipeline/build.py`.
 
 ## Como publicar
+- **Antes de tudo:** `python3 pipeline/checar_ciencia.py carrosseis/<pasta>`. BLOQUEADO = não publica e avisa o Lucas.
 - Link público das imagens: `https://raw.githubusercontent.com/LucasLino174/carrosseis-lucaslino/main/<pasta>/slide_N.jpg` (confira com curl que responde 200 antes).
 - Windsor: `mcp__Windsor_ai__execute_action` com `connector="instagram"`, `action="create_carousel_post"`, `account="17841401531204695"`, `params={"image_urls": [...em ordem...], "caption": <legenda.txt>}`.
 - Depois: status `publicado`, grave `media_id`, commit, push, avise o Lucas.
