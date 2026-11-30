@@ -107,12 +107,13 @@
       "data": "2026-11-30",
       "hora": "19:00",
       "pasta": "carrosseis/2026-11-30-forca-corredor",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Treino de força é o seguro do corredor",
       "angulo": "Treino de força reduz lesões esportivas; alongamento não. Conferir: Lauersen et al., BJSM 2014. Conectar com calistenia.",
       "ilustracao_sugerida": "perna de corredor em vista lateral com músculos em volume",
       "estilo": "escuro",
-      "layout": "base"
+      "layout": "base",
+      "media_id": "18125809837919858"
     },
     {
       "id": "agulhamento",
