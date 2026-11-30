@@ -528,7 +528,7 @@ def s_convite(s, c):
              f'{itens}'
              f'<div style="display:flex;align-items:center;gap:6px;margin-top:9px;font-size:9.5px;color:{GRAY}">'
              f'<img src="{AVATAR}" style="width:20px;height:20px;border-radius:50%;object-fit:cover"/>'
-             f'<span><b style="color:{INK}">{NOME}</b> · {s.get("credencial", "Fisioterapeuta")}</span></div>'
+             f'<span><b style="color:{INK}">{NOME}</b> · {s.get("credencial", "Fisioterapeuta · CREFITO-7 nº 433457-F")}</span></div>'
              f'{carimbo}</div>')
     palavra = (f'<div style="display:flex;align-items:center;gap:10px;margin-top:16px;">'
                f'<div style="width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:none">{_ig("enviar", "#fff", 16)}</div>'
