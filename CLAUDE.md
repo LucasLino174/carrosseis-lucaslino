@@ -72,3 +72,15 @@ Mensagens em português. Termine com:
 ```
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 ```
+
+## Reels (decisão do Lucas em 01/12/2026)
+Só Instagram (sem TikTok). Fila em `reels/fila_reels.json`; cada Reel tem a pasta `reels/<data>-<slug>/` com `fontes.md` e `legenda.txt` (mesma regra de ciência dos carrosséis: rode `python3 pipeline/checar_ciencia.py reels/<pasta>` antes de pedir aprovação e antes de publicar; BLOQUEADO = não publica).
+- **Agenda:** terça 19:00 = roteiro **geral e curto** (G, 25–35s); quinta 12:00 = roteiro **específico e longo** (E, 55–72s), sempre alternando. 8 Reels por mês. Teste de horário (ter 19h × qui 12h) até jan/2027; depois fixar o melhor com os dados do Windsor.
+- **Roteiros:** doc "20 Roteiros de Reels — Estrutura Excelente" (https://claude.ai/artifact/4Dx6YHtyLJMya9trH2HkKz). Novos roteiros seguem a mesma estrutura e a mesma regra de ciência.
+- **Gravação:** 1 dia por mês grava os 8 Reels do mês seguinte (o Lucas sozinho, em casa, sem paciente; trocar de camiseta entre os vídeos).
+- **Edição:** EDITOR AUTOMATICO no computador do Lucas (`Videos/EDITOR AUTOMATICO`). A edição já sai com **música sem direitos autorais embutida, baixinha sob a voz** (o Windsor não adiciona música da biblioteca do Instagram). Exporta `video.mp4` (9:16, ≤ 1 GB) e `capa.jpg`.
+- **Hospedagem do vídeo:** suba `video.mp4` e `capa.jpg` como assets da release do mês no GitHub (`gh release create reels-AAAA-MM` uma vez, depois `gh release upload reels-AAAA-MM <arquivo> --clobber`, nomeando `<data>-<slug>.mp4` e `<data>-<slug>.jpg`). Não faça commit de vídeo no repositório (incha o histórico). Grave `video_url` e `capa_url` na fila e confira com `curl -sIL` que respondem 200. **Testar no primeiro Reel**: se o Instagram recusar a URL de release, use o raw do repositório como plano B e avise o Lucas.
+- **Status:** `pendente` → `gravado` → `editado` (vídeo no ar na release) → `rascunho` (enviado ao Lucas) → `aprovado` → `publicado` (ou `pulado`).
+- **Aprovação:** domingo, junto com os carrosséis: mandar ao Lucas o vídeo (SendUserFile), a capa, a legenda e as fontes com DOI. Nada vai ao ar sem o "sim" dele.
+- **Publicação (Windsor):** `mcp__Windsor_ai__execute_action` com `connector="instagram"`, `action="create_video_post"`, `account="17841401531204695"`, `params={"video_url": ..., "caption": <legenda.txt>, "cover_url": <capa_url>, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}`. **Sempre Reel de teste** (aparece primeiro para quem não segue) com compartilhamento automático com os seguidores se performar bem (decisão do Lucas). Depois: status `publicado`, grave `media_id`, commit, push, avise o Lucas.
+- **Legenda:** gancho na 1ª linha, explicação curta, CTA para o WhatsApp ("Me chama no WhatsApp (link no perfil) e me conta o caso: atendo em casa em Ilhéus."), "Referências:" e hashtags (#fisioterapia + tema + #ilheus). Máx. 2200 caracteres.

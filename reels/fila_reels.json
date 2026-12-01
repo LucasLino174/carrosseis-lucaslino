@@ -1,0 +1,127 @@
+{
+  "fuso": "America/Bahia",
+  "agenda": {
+    "terca": "19:00 (geral, curto, 25-35s)",
+    "quinta": "12:00 (específico, longo, 55-72s)"
+  },
+  "publicacao": {
+    "tipo": "trial_reel",
+    "graduation_strategy": "SS_PERFORMANCE"
+  },
+  "status_possiveis": [
+    "pendente",
+    "gravado",
+    "editado",
+    "rascunho",
+    "aprovado",
+    "publicado",
+    "pulado"
+  ],
+  "roteiros_doc": "https://claude.ai/artifact/4Dx6YHtyLJMya9trH2HkKz",
+  "reels": [
+    {
+      "id": "dor-nas-costas-cama",
+      "data": "2026-12-08",
+      "hora": "19:00",
+      "roteiro": "G1",
+      "tipo": "geral",
+      "tema": "Dor nas costas: cama ou movimento?",
+      "pasta": "reels/2026-12-08-dor-nas-costas-cama",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "artrose-joelho-exercicio",
+      "data": "2026-12-10",
+      "hora": "12:00",
+      "roteiro": "E5",
+      "tipo": "especifico",
+      "tema": "Artrose no joelho: exercício é tratamento, não proibição",
+      "pasta": "reels/2026-12-10-artrose-joelho-exercicio",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "quedas-equilibrio",
+      "data": "2026-12-15",
+      "hora": "19:00",
+      "roteiro": "G6",
+      "tipo": "geral",
+      "tema": "Cair não é \"coisa da idade\"",
+      "pasta": "reels/2026-12-15-quedas-equilibrio",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "protese-reabilitar-em-casa",
+      "data": "2026-12-17",
+      "hora": "12:00",
+      "roteiro": "E9",
+      "tipo": "especifico",
+      "tema": "Prótese de joelho ou quadril: dá para reabilitar em casa?",
+      "pasta": "reels/2026-12-17-protese-reabilitar-em-casa",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "postura-perfeita",
+      "data": "2026-12-22",
+      "hora": "19:00",
+      "roteiro": "G9",
+      "tipo": "geral",
+      "tema": "A postura \"perfeita\" não existe",
+      "pasta": "reels/2026-12-22-postura-perfeita",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "prevencao-lca",
+      "data": "2026-12-24",
+      "hora": "12:00",
+      "roteiro": "E8",
+      "tipo": "especifico",
+      "tema": "Dá para reduzir o risco de lesão do LCA?",
+      "pasta": "reels/2026-12-24-prevencao-lca",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "fisio-em-casa-funciona",
+      "data": "2026-12-29",
+      "hora": "19:00",
+      "roteiro": "G10",
+      "tipo": "geral",
+      "tema": "Fisioterapia em casa funciona?",
+      "pasta": "reels/2026-12-29-fisio-em-casa-funciona",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    },
+    {
+      "id": "ombro-alem-do-manguito",
+      "data": "2026-12-31",
+      "hora": "12:00",
+      "roteiro": "E1",
+      "tipo": "especifico",
+      "tema": "O ombro não é só manguito rotador",
+      "pasta": "reels/2026-12-31-ombro-alem-do-manguito",
+      "status": "pendente",
+      "video_url": null,
+      "capa_url": null,
+      "media_id": null
+    }
+  ]
+}
