@@ -120,12 +120,14 @@
       "data": "2026-12-02",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-02-agulhamento",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Agulhamento a seco: o que a ciência realmente mostra",
       "angulo": "Efeito de curto prazo na dor; melhor combinado com exercício; evidência heterogênea. Conferir revisões sistemáticas recentes. Tema de trabalho apresentado pelo próprio Lucas (ombro de atletas overhead).",
       "ilustracao_sugerida": "agulha fina entrando em fibra muscular (trapézio/ombro), traço anatômico",
       "estilo": "editorial",
-      "layout": "topo"
+      "layout": "topo",
+      "media_id": "18147342430520751",
+      "publicado_em": "2026-12-02T12:10-03:00"
     },
     {
       "id": "entorse-tornozelo",
