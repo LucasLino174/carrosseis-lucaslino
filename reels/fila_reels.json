@@ -1,8 +1,8 @@
 {
   "fuso": "America/Bahia",
   "agenda": {
-    "terca": "19:00 (geral, curto, 25-35s)",
-    "quinta": "12:00 (específico, longo, 55-72s)"
+    "terca": "19:00 (tema geral, 20-30s)",
+    "quinta": "12:00 (tema específico, 20-30s)"
   },
   "publicacao": {
     "tipo": "trial_reel",
@@ -25,7 +25,7 @@
       "hora": "19:00",
       "roteiro": "G1",
       "tipo": "geral",
-      "tema": "Lombalgia aguda: repouso ou movimento?",
+      "tema": "Dor nas costas: cama ou movimento?",
       "pasta": "reels/2026-12-08-dor-nas-costas-cama",
       "status": "pendente",
       "video_url": null,
@@ -38,7 +38,7 @@
       "hora": "12:00",
       "roteiro": "E5",
       "tipo": "especifico",
-      "tema": "Osteoartrite de joelho: exercício é tratamento central",
+      "tema": "Artrose no joelho: exercício é tratamento",
       "pasta": "reels/2026-12-10-artrose-joelho-exercicio",
       "status": "pendente",
       "video_url": null,
@@ -51,7 +51,7 @@
       "hora": "19:00",
       "roteiro": "G6",
       "tipo": "geral",
-      "tema": "Quedas em idosos não são \"coisa da idade\"",
+      "tema": "Cair não é \"coisa da idade\"",
       "pasta": "reels/2026-12-15-quedas-equilibrio",
       "status": "pendente",
       "video_url": null,
@@ -64,7 +64,7 @@
       "hora": "12:00",
       "roteiro": "E9",
       "tipo": "especifico",
-      "tema": "Artroplastia de joelho ou quadril: reabilitação domiciliar",
+      "tema": "Prótese no joelho: dá para reabilitar em casa?",
       "pasta": "reels/2026-12-17-protese-reabilitar-em-casa",
       "status": "pendente",
       "video_url": null,
@@ -77,7 +77,7 @@
       "hora": "19:00",
       "roteiro": "G9",
       "tipo": "geral",
-      "tema": "Postura \"perfeita\" e dor lombar: o que a evidência sustenta",
+      "tema": "A postura \"perfeita\" não existe",
       "pasta": "reels/2026-12-22-postura-perfeita",
       "status": "pendente",
       "video_url": null,
@@ -90,7 +90,7 @@
       "hora": "12:00",
       "roteiro": "E8",
       "tipo": "especifico",
-      "tema": "Lesão do LCA: treino neuromuscular reduz o risco",
+      "tema": "Lesão do LCA: treino reduz pela metade",
       "pasta": "reels/2026-12-24-prevencao-lca",
       "status": "pendente",
       "video_url": null,
@@ -103,7 +103,7 @@
       "hora": "19:00",
       "roteiro": "G10",
       "tipo": "geral",
-      "tema": "Fisioterapia domiciliar: o que dizem os ensaios clínicos",
+      "tema": "Fisioterapia em casa funciona?",
       "pasta": "reels/2026-12-29-fisio-em-casa-funciona",
       "status": "pendente",
       "video_url": null,
@@ -116,7 +116,7 @@
       "hora": "12:00",
       "roteiro": "E1",
       "tipo": "especifico",
-      "tema": "Complexo do ombro: muito além do manguito rotador",
+      "tema": "O ombro não é só manguito",
       "pasta": "reels/2026-12-31-ombro-alem-do-manguito",
       "status": "pendente",
       "video_url": null,
@@ -124,5 +124,5 @@
       "media_id": null
     }
   ],
-  "linguagem": "técnica (decisão do Lucas em 03/12/2026)"
+  "linguagem": "simples, estrutura excelente, 20-30s (decisão do Lucas em 03/12/2026)"
 }
