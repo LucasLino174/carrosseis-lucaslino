@@ -3,3 +3,4 @@ __pycache__/
 !pipeline/assets/*.png
 !inspiracoes/*.png
 carrosseis/*/carrossel.html
+pipeline/modelos3d/stl/
