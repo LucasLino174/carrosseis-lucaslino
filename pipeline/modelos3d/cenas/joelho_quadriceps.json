@@ -1,4 +1,38 @@
-{"nome": "joelho_quadriceps",
- "descricao": "Joelho direito em 3/4 anterior: fêmur, tíbia, fíbula e patela; reto femoral em verde-água, vastos lateral e medial translúcidos.",
- "partes": [["24474","osso"],["24477","osso"],["24480","osso"],["24486","osso"],["38928","alvo"],["38930","musculo"],["38932","musculo"]],
- "rot_x": -90, "rot_z": -21.6, "zoom": 1.15, "foco_y": -0.08}
+{
+ "nome": "joelho_quadriceps",
+ "descricao": "Joelho direito em vista anterior 3/4, perna estendida: fêmur, tíbia, fíbula e patela; reto femoral em verde-água, vastos lateral e medial translúcidos.",
+ "partes": [
+  [
+   "24474",
+   "osso"
+  ],
+  [
+   "24477",
+   "osso"
+  ],
+  [
+   "24480",
+   "osso"
+  ],
+  [
+   "24486",
+   "osso"
+  ],
+  [
+   "38928",
+   "alvo"
+  ],
+  [
+   "38930",
+   "musculo"
+  ],
+  [
+   "38932",
+   "musculo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 20,
+ "zoom": 1.15,
+ "foco_y": -0.08
+}

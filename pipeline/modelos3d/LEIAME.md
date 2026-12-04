@@ -15,4 +15,4 @@ Referência: Mitsuhashi N et al. BodyParts3D: 3D structure database for anatomic
    - baixa os STL que faltam para `stl/` (cache), renderiza com three.js no Chromium (fundo transparente, 1080x1350)
      e grava `pipeline/ilustracoes/reais/<nome>.png` + o módulo `pipeline/ilustracoes/real_<nome>.py`.
 3. Use `"ilustracao": "real_<nome>"` na spec, como qualquer outra ilustração (capa, `arte`, `modelo`, `panoramicas`).
-4. Abra o PNG (Read) e ajuste rotação/zoom até a estrutura-alvo ficar clara.
+4. Abra o PNG (Read) e ajuste rotação/zoom até a estrutura-alvo ficar clara. **Confira a orientação anatômica** (pedido do Lucas em 04/12/2026): a articulação tem de parecer natural, sem dar impressão de dobrar ao contrário. Na dúvida, renderize 4 a 6 valores de `rot_z` lado a lado e escolha. Referência do joelho: `rot_z` = 20 (vista anterior 3/4, perna estendida); -21,6 parecia hiperestendido e foi reprovado.
