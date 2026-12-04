@@ -27,14 +27,15 @@
       "tipo": "geral",
       "tema": "Dor nas costas: cama ou movimento?",
       "pasta": "reels/2026-12-08-dor-nas-costas-cama",
-      "status": "aprovado",
+      "status": "publicado",
       "video_url": "https://raw.githubusercontent.com/LucasLino174/carrosseis-lucaslino/midia/reels/2026-12/2026-12-04-dor-nas-costas.mp4",
       "capa_url": null,
-      "media_id": null,
+      "media_id": "18232610866330438",
       "video_url_alternativa": "https://cdn.jsdelivr.net/gh/LucasLino174/carrosseis-lucaslino@midia/reels/2026-12/2026-12-04-dor-nas-costas.mp4",
       "thumb_offset": 1800,
       "arquivo_origem": "EDITOR AUTOMATICO/1203_FINAL_v3.mp4 (versão leve: 1203_FINAL_v3_instagram.mp4)",
-      "obs": "Antecipado de 08/12 para sex 04/12 19h a pedido do Lucas (03/12, 23h10), que pediu para programar este vídeo."
+      "obs": "Antecipado de 08/12 para sex 04/12 19h a pedido do Lucas (03/12, 23h10), que pediu para programar este vídeo.",
+      "publicado_em": "2026-12-04T19:00-03:00"
     },
     {
       "id": "artrose-joelho-exercicio",
