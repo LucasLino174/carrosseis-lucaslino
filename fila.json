@@ -134,12 +134,14 @@
       "data": "2026-12-04",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-04-entorse-tornozelo",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Entorse de tornozelo não é 'só uma torcida'",
       "angulo": "Recidiva e instabilidade crônica são comuns; treino de equilíbrio/propriocepção reduz recidivas. Conferir: Doherty et al., BJSM 2017 (consenso/meta-análise); diretrizes de entorse lateral.",
       "ilustracao_sugerida": "tornozelo/pé em vista lateral com ligamento talofibular anterior em verde-água",
       "estilo": "escuro",
-      "layout": "topo"
+      "layout": "topo",
+      "media_id": "18120621086100054",
+      "publicado_em": "2026-12-04T12:10-03:00"
     },
     {
       "id": "estalar-as-costas-nao-coloca",
