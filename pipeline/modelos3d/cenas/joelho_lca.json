@@ -1,0 +1,48 @@
+{
+ "nome": "joelho_lca",
+ "descricao": "Joelho direito em 3/4 com o ligamento cruzado anterior (LCA) em verde-água, meniscos, cartilagem e ligamentos colaterais",
+ "partes": [
+  [
+   "hra:VH_M_Knee_R#femur_R",
+   "osso"
+  ],
+  [
+   "hra:VH_M_Knee_R#tibia",
+   "osso"
+  ],
+  [
+   "hra:VH_M_Knee_R#fibula",
+   "osso"
+  ],
+  [
+   "hra:VH_M_Knee_R#meniscus",
+   "ligamento"
+  ],
+  [
+   "hra:VH_M_Knee_R#articular_cartilage",
+   "ligamento"
+  ],
+  [
+   "hra:VH_M_Ligaments_Knee_R#anterior_cruciate",
+   "alvo"
+  ],
+  [
+   "hra:VH_M_Ligaments_Knee_R#posterior_cruciate",
+   "ligamento"
+  ],
+  [
+   "hra:VH_M_Ligaments_Knee_R#fibular_collateral",
+   "ligamento"
+  ],
+  [
+   "hra:VH_M_Ligaments_Knee_R#tibial_collat",
+   "ligamento"
+  ]
+ ],
+ "rot_x": 0,
+ "rot_z": 0,
+ "zoom": 0.7,
+ "foco_y": -0.08,
+ "fov": 24,
+ "rot_y": 200
+}

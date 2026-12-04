@@ -16,3 +16,8 @@ Referência: Mitsuhashi N et al. BodyParts3D: 3D structure database for anatomic
      e grava `pipeline/ilustracoes/reais/<nome>.png` + o módulo `pipeline/ilustracoes/real_<nome>.py`.
 3. Use `"ilustracao": "real_<nome>"` na spec, como qualquer outra ilustração (capa, `arte`, `modelo`, `panoramicas`).
 4. Abra o PNG (Read) e ajuste rotação/zoom até a estrutura-alvo ficar clara. **Confira a orientação anatômica** (pedido do Lucas em 04/12/2026): a articulação tem de parecer natural, sem dar impressão de dobrar ao contrário. Na dúvida, renderize 4 a 6 valores de `rot_z` lado a lado e escolha. Referência do joelho: `rot_z` = 20 (vista anterior 3/4, perna estendida); -21,6 parecia hiperestendido e foi reprovado.
+
+## Segunda fonte: HRA (HuBMAP CCF 3D Reference Object Library, CC BY 4.0)
+Joelho (ossos, cartilagem, meniscos), ligamentos do joelho (LCA, LCP, colaterais, anterolateral, patelar), reto femoral/tendão do quadríceps, pelve, vértebras, medula. Arquivos em `VH_Male/v1.2/` e `VH_Female/v1.2/` do repositório (baixados por raw.githubusercontent e guardados em `glb/`, fora do git).
+Parte da cena: `["hra:VH_M_Ligaments_Knee_R#anterior_cruciate", "alvo"]`; sem `#` entra o arquivo inteiro. Use `"rot_x": 0` (os GLB já vêm em pé) e gire com `rot_y`. Referência: `cenas/joelho_lca.json` (rot_y 200, vista posterolateral em que o LCA aparece).
+Licença: BodyParts3D passou a CC BY 4.0 em 27/02/2025 (dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). O renderizador imprime a linha de atribuição certa para a legenda.
