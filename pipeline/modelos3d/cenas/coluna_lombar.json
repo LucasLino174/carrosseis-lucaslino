@@ -1,0 +1,55 @@
+{
+ "nome": "coluna_lombar",
+ "descricao": "Coluna lombar (L1-L5) com sacro em 3/4 posterolateral: vértebras em marfim, discos intervertebrais em verde-água.",
+ "partes": [
+  [
+   13072,
+   "osso"
+  ],
+  [
+   13073,
+   "osso"
+  ],
+  [
+   13074,
+   "osso"
+  ],
+  [
+   13075,
+   "osso"
+  ],
+  [
+   13076,
+   "osso"
+  ],
+  [
+   16202,
+   "osso"
+  ],
+  [
+   16033,
+   "alvo"
+  ],
+  [
+   16034,
+   "alvo"
+  ],
+  [
+   16035,
+   "alvo"
+  ],
+  [
+   16036,
+   "alvo"
+  ],
+  [
+   16037,
+   "alvo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 110,
+ "zoom": 2.7,
+ "foco_y": -0.05,
+ "foco_x": 0.04
+}

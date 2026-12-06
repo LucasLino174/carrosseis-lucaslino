@@ -1,0 +1,91 @@
+{
+ "nome": "cerebro_dor",
+ "descricao": "Hemisfério cerebral direito em vista lateral 3/4, giros em marfim e giro pós-central (córtex somatossensorial) e ínsula em verde-água; cerebelo e tronco encefálico.",
+ "partes": [
+  [
+   72653,
+   "osso"
+  ],
+  [
+   72655,
+   "osso"
+  ],
+  [
+   72661,
+   "osso"
+  ],
+  [
+   72665,
+   "alvo"
+  ],
+  [
+   72667,
+   "osso"
+  ],
+  [
+   72669,
+   "osso"
+  ],
+  [
+   72685,
+   "osso"
+  ],
+  [
+   72687,
+   "osso"
+  ],
+  [
+   72689,
+   "osso"
+  ],
+  [
+   72701,
+   "osso"
+  ],
+  [
+   72705,
+   "osso"
+  ],
+  [
+   72717,
+   "alvo"
+  ],
+  [
+   72800,
+   "osso"
+  ],
+  [
+   72804,
+   "osso"
+  ],
+  [
+   72975,
+   "osso"
+  ],
+  [
+   72977,
+   "alvo"
+  ],
+  [
+   67944,
+   "ligamento"
+  ],
+  [
+   67943,
+   "ligamento"
+  ],
+  [
+   62004,
+   "ligamento"
+  ],
+  [
+   258714,
+   "alvo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 90,
+ "zoom": 3.1,
+ "foco_y": 0.0,
+ "foco_x": 0.04
+}

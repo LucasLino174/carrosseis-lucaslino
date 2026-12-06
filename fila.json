@@ -148,36 +148,45 @@
       "data": "2026-12-07",
       "hora": "19:00",
       "pasta": "carrosseis/2026-12-07-estalar-as-costas-nao-coloca",
-      "status": "pendente",
+      "status": "rascunho",
       "tema": "Estalar as costas não \"coloca nada no lugar\"",
       "pilar": "Mitos de tratamento",
       "angulo": "Referências sugeridas (confirmar no PubMed): O estalo é cavitação (gás) na articulação. Kawchuk et al., PLoS One 2015 (cavitação em tempo real na RM)",
       "formato": "curto",
-      "slides": 5
+      "slides": 5,
+      "estilo": "editorial",
+      "layout": "base",
+      "conceito": "A"
     },
     {
       "id": "dor-nao-e-o-mesmo",
       "data": "2026-12-09",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-09-dor-nao-e-o-mesmo",
-      "status": "pendente",
+      "status": "rascunho",
       "tema": "Dor não é o mesmo que lesão",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Educação em neurociência da dor: Louw et al., Physiother Theory Pract 2016 (revisão sistemática)",
       "formato": "medio",
-      "slides": 8
+      "slides": 8,
+      "estilo": "escuro",
+      "layout": "base",
+      "conceito": "B"
     },
     {
       "id": "agachar-com-o-joelho-passando",
       "data": "2026-12-11",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-11-agachar-com-o-joelho-passando",
-      "status": "pendente",
+      "status": "rascunho",
       "tema": "Agachar com o joelho passando da ponta do pé é perigoso?",
       "pilar": "Biomecânica",
       "angulo": "Referências sugeridas (confirmar no PubMed): Restringir o joelho aumenta a carga no quadril e na lombar: Fry et al., J Strength Cond Res 2003",
       "formato": "curto",
-      "slides": 5
+      "slides": 5,
+      "estilo": "editorial",
+      "layout": "topo",
+      "conceito": "A"
     },
     {
       "id": "ruptura-no-manguito-no-exame",

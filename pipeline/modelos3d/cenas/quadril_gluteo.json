@@ -1,0 +1,27 @@
+{
+ "nome": "quadril_gluteo",
+ "descricao": "Quadril e coxa direitos em 3/4 posterolateral: osso do quadril, sacro, fêmur; glúteo máximo em verde-água (o quadril assume a carga quando o joelho não avança no agachamento).",
+ "partes": [
+  [
+   16586,
+   "osso"
+  ],
+  [
+   16202,
+   "osso"
+  ],
+  [
+   24474,
+   "osso"
+  ],
+  [
+   22328,
+   "alvo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 120,
+ "zoom": 2.3,
+ "foco_y": 0.25,
+ "foco_x": 0.22
+}

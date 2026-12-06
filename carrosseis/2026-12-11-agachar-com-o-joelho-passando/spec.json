@@ -1,0 +1,163 @@
+{
+ "titulo": "Agachar com o joelho passando da ponta do pé é perigoso?",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Agachar com o joelho passando da ponta do pé é perigoso?",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "CARGA",
+   "cor": "#6CC3B7",
+   "x": 250,
+   "y": 300,
+   "tamanho": 150,
+   "opacidade": 0.22
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_joelho_quadriceps",
+   "layout": "topo",
+   "fundo": "claro",
+   "deslocamento_arte": 120,
+   "escala_arte": 1.2,
+   "origem_arte": "50% 50%",
+   "tipografia": "impacto",
+   "tamanho": 38,
+   "tag": "AGACHAMENTO",
+   "titulo": "Joelho passando da ponta do pé ==é perigoso?==",
+   "subtitulo": "O que acontece quando você **trava o joelho** no agachamento.",
+   "altura_degrade": 330,
+   "gancho": "no fim: e se doer?"
+  },
+  {
+   "tipo": "comparacao",
+   "fundo": "areia",
+   "tag": "MITO X CIÊNCIA",
+   "titulo": "\"Nunca passe o joelho da **ponta do pé**\"",
+   "esquerda": {
+    "rotulo": "O MITO",
+    "itens": [
+     "Joelho passou da ponta = lesão",
+     "Segurar o joelho protege tudo",
+     "Agachar fundo estraga o joelho"
+    ]
+   },
+   "direita": {
+    "rotulo": "A CIÊNCIA",
+    "itens": [
+     "Travar o joelho **joga carga** para quadril e lombar",
+     "O joelho avançar um pouco **divide a carga**",
+     "Fundo, com técnica e progressão, **sem mais risco** de lesão"
+    ]
+   },
+   "fonte": "Fry et al., <i>J Strength Cond Res</i>, 2003 · Hartmann et al., <i>Sports Med</i>, 2013",
+   "gancho": "o teste da barreira"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "claro",
+   "disposicao": "topo",
+   "tag": "O ESTUDO",
+   "titulo": "Barreira no joelho:<br>quadril com <br>**10x mais carga**",
+   "itens": [
+    {
+     "rotulo": "Joelho livre",
+     "valor": 28,
+     "texto": "28",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "Joelho travado",
+     "valor": 303,
+     "texto": "303",
+     "cor": "coral"
+    }
+   ],
+   "texto": "O joelho aliviou 22% (de 150 para 117 N·m), mas o **quadril e o tronco** pagaram a conta. Estudo pequeno: 7 homens treinados.",
+   "fonte": "Fry et al., <i>J Strength Cond Res</i>, 2003",
+   "modelo": {
+    "ilustracao": "real_quadril_gluteo",
+    "x": 270,
+    "y": 40,
+    "w": 150,
+    "h": 190,
+    "escala": 0.45,
+    "ox": -25,
+    "oy": -20
+   },
+   "gancho": "mas tem exceção",
+   "rotulo": "CARGA NO QUADRIL (N·m)"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "areia",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Então, **como agachar?**",
+   "itens": [
+    {
+     "titulo": "Sem dor: deixe o joelho ir",
+     "texto": "Avançar um pouco **divide a carga** com quadril e tronco.",
+     "chip": "OK",
+     "chip_texto": "SEM DOR",
+     "icone": "check"
+    },
+    {
+     "titulo": "Dor na frente do joelho?",
+     "texto": "Joelho atrás da ponta **reduziu o estresse na patela** (25 mulheres).",
+     "chip": "↓",
+     "chip_texto": "PATELA",
+     "icone": "alerta"
+    },
+    {
+     "titulo": "Fundo, com progressão",
+     "texto": "Com técnica e carga gradual, **sem mais risco** de lesão.",
+     "chip": "+",
+     "chip_texto": "PROGRESSÃO",
+     "icone": "carga"
+    }
+   ],
+   "fonte_ref": "Fry, 2003 · Kernozek, 2018 · Hartmann, 2013",
+   "modelo": {
+    "ilustracao": "real_joelho_lca",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 110,
+    "escala": 0.3,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Dói ao agachar? **Vamos ver o seu movimento.**",
+   "ficha_titulo": "AVALIAÇÃO · JOELHO",
+   "ficha_numero": "11/12",
+   "itens": [
+    "Seu **agachamento** analisado",
+    "Força de **quadril e coxa**",
+    "Ajustes para treinar **sem dor**"
+   ],
+   "palavra": "AGACHAR",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Fry et al., J Strength Cond Res, 2003. Hartmann et al., Sports Med, 2013. Kernozek et al., J Sport Rehabil, 2018. Modelos 3D: BodyParts3D © DBCLS e HRA/HuBMAP 3D Reference Object Library, CC BY 4.0."
+  }
+ ]
+}

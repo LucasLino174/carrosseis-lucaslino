@@ -1,0 +1,213 @@
+{
+ "titulo": "Dor não é o mesmo que lesão",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Dor não é o mesmo que lesão.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "ALARME",
+   "cor": "#6CC3B7",
+   "x": 230,
+   "y": 372,
+   "tamanho": 105,
+   "opacidade": 0.16
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_cerebro_dor",
+   "layout": "base",
+   "escala_arte": 1.15,
+   "y_arte": -20,
+   "origem_arte": "50% 35%",
+   "tipografia": "impacto",
+   "tamanho": 44,
+   "tag": "DOR",
+   "titulo": "Dor ==não é o mesmo== que lesão",
+   "subtitulo": "Por que a **dor nas costas** pode ser forte mesmo sem um dano grave.",
+   "gancho": "no fim: o que fazer"
+  },
+  {
+   "tipo": "dialogo",
+   "fundo": "marinho",
+   "tag": "O QUE PENSAMOS",
+   "fala_a": "Se dói tanto assim, alguma coisa estragou aí dentro.",
+   "fala_b": "A dor funciona como um **alarme de proteção**. Ela mostra que o corpo **percebe uma ameaça**, não mede o tamanho do dano.",
+   "texto": "Os sinais do corpo contam, mas não são a história toda.",
+   "fonte_ref": "Moseley & Butler, <i>J Pain</i>, 2015",
+   "gancho": "e o meu exame?"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "O EXAME",
+   "titulo": "Ressonância de quem **não tem dor**: é envelhecimento normal",
+   "itens": [
+    {
+     "rotulo": "Desgaste do disco, aos 20 anos",
+     "valor": 37,
+     "texto": "37%",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "Desgaste do disco, aos 80 anos",
+     "valor": 96,
+     "texto": "96%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Abaulamento do disco, aos 20 anos",
+     "valor": 30,
+     "texto": "30%",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "Abaulamento do disco, aos 80 anos",
+     "valor": 84,
+     "texto": "84%",
+     "cor": "verde"
+    }
+   ],
+   "fonte": "Brinjikji et al., <i>AJNR</i>, 2015 · 33 estudos, 3.110 pessoas sem dor",
+   "gancho": "lesão sem dor existe"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "real_coluna_lombar",
+   "escala": 0.72,
+   "x": 110,
+   "y": -20,
+   "fundo": "marinho",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "O LAUDO",
+   "titulo": "O laudo **não é** o termômetro da dor",
+   "texto": "Pode haver alteração no exame **sem dor nenhuma**, e dor forte com um exame quase normal. Por isso o exame é lido junto com a sua história e a avaliação.",
+   "fonte_ref": "Brinjikji et al., <i>AJNR</i>, 2015 · Moseley & Butler, <i>J Pain</i>, 2015",
+   "gancho": "entender ajuda?",
+   "origem": "60% 0%"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "escuro",
+   "disposicao": "centro",
+   "tag": "ENTENDER TRATA",
+   "numero": "-1,1",
+   "unidade": "ponto de dor (0 a 10)",
+   "anel": 11,
+   "titulo": "Entender a dor + exercício aliviou mais do que só exercício",
+   "texto": "17 ensaios, 1.078 pessoas com **dor nas costas crônica**. A incapacidade também caiu mais. Efeito medido a curto prazo.",
+   "fonte": "Ma et al., <i>Physiother Theory Pract</i>, 2024",
+   "modelo": {
+    "ilustracao": "coluna",
+    "x": 300,
+    "y": 44,
+    "w": 120,
+    "h": 230,
+    "escala": 0.5,
+    "ox": -50,
+    "oy": -20
+   },
+   "gancho": "o que mais muda"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "marinho",
+   "tag": "O QUE MUDA",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": false,
+   "titulo": "Quando a dor é **entendida**",
+   "itens": [
+    {
+     "titulo": "Menos dor e incapacidade",
+     "texto": "13 ensaios com dor crônica: **melhor função** e menos dor.",
+     "chip": "13",
+     "chip_texto": "ENSAIOS",
+     "icone": "check"
+    },
+    {
+     "titulo": "Menos medo de se mexer",
+     "texto": "Menos medo e catastrofização, **mais movimento**.",
+     "chip": "↑",
+     "chip_texto": "MOVIMENTO",
+     "icone": "pulso"
+    },
+    {
+     "titulo": "O limite honesto",
+     "texto": "8 ensaios (615 pessoas): efeito **a curto prazo**; longo prazo ainda sem prova.",
+     "chip": "?",
+     "chip_texto": "LONGO PRAZO",
+     "icone": "relogio"
+    }
+   ],
+   "fonte_ref": "Louw et al., 2016 · Wood &amp; Hendrick, 2019",
+   "gancho": "agora, na prática"
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Doeu? Lembre disto",
+   "itens": [
+    {
+     "titulo": "Exame não é sentença",
+     "texto": "Desgaste e abaulamento são **comuns em quem não tem dor**."
+    },
+    {
+     "titulo": "Aprenda como a dor funciona",
+     "texto": "Entender o alarme **diminui o medo** e ajuda a voltar a se mexer."
+    },
+    {
+     "titulo": "Junte com exercício",
+     "texto": "Educação em dor **+ exercício** funcionou melhor do que exercício sozinho."
+    }
+   ],
+   "texto": "Dor que não passa ou que piora: procure avaliação.",
+   "fonte_ref": "Brinjikji, 2015 · Louw, 2016 · Ma, 2024",
+   "modelo": {
+    "ilustracao": "perna_corredor",
+    "x": 300,
+    "y": 36,
+    "w": 120,
+    "h": 80,
+    "escala": 0.3,
+    "ox": 0,
+    "oy": -40
+   },
+   "gancho": "último: sua avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Dor que não passa? **Vamos entender a sua.**",
+   "ficha_titulo": "AVALIAÇÃO · DOR",
+   "ficha_numero": "09/12",
+   "itens": [
+    "Ler o seu exame **com calma**",
+    "Entender o que **piora e alivia** a sua dor",
+    "Plano de **exercício** com progressão"
+   ],
+   "palavra": "DOR",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Moseley & Butler, J Pain, 2015. Brinjikji et al., AJNR, 2015. Louw et al., Physiother Theory Pract, 2016. Ma et al., Physiother Theory Pract, 2024. Wood & Hendrick, Eur J Pain, 2019. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}

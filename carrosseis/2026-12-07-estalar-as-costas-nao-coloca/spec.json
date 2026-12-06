@@ -1,0 +1,141 @@
+{
+ "titulo": "Estalar as costas não coloca nada no lugar",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Estalar as costas não coloca nada no lugar.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "CREC!",
+   "cor": "#6CC3B7",
+   "x": 250,
+   "y": 300,
+   "tamanho": 150,
+   "opacidade": 0.25
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_coluna_lombar",
+   "layout": "base",
+   "fundo": "claro",
+   "escala_arte": 1.25,
+   "y_arte": 10,
+   "origem_arte": "50% 40%",
+   "tipografia": "impacto",
+   "tamanho": 40,
+   "tag": "DOR NAS COSTAS",
+   "titulo": "Estalar as costas ==não coloca nada no lugar==",
+   "subtitulo": "O que é o barulho e o que a ciência diz sobre **dor nas costas**.",
+   "gancho": "no fim: o que ajuda"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "real_mao_estalo",
+   "escala": 0.78,
+   "x": 110,
+   "y": -118,
+   "fundo": "areia",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "O BARULHO",
+   "titulo": "O \"crec\" é **gás**, não osso voltando",
+   "texto": "Na ressonância em tempo real, o estalo apareceu junto com uma **bolha de gás** que se forma no líquido da articulação. E estalar os dedos por anos não foi ligado a artrose (215 pessoas).",
+   "fonte_ref": "Kawchuk et al., <i>PLoS One</i>, 2015 · Deweber et al., <i>JABFM</i>, 2011",
+   "gancho": "e na coluna?"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "claro",
+   "disposicao": "base",
+   "tag": "NA COLUNA",
+   "numero": "46%",
+   "unidade": "dos estalos no alvo",
+   "anel": 46,
+   "titulo": "Só 57 de 124 estalos saíram da vértebra que o profissional mirou",
+   "texto": "Em média, o estalo saiu a **5 cm do alvo**, e cada manobra fez de 2 a 6 estalos. O barulho não mostra que uma vértebra \"voltou ao lugar\".",
+   "fonte": "Ross et al., <i>Spine</i>, 2004",
+   "modelo": {
+    "ilustracao": "coluna",
+    "x": 0,
+    "y": 40,
+    "w": 130,
+    "h": 250,
+    "escala": 0.55,
+    "ox": -55,
+    "oy": -20
+   },
+   "gancho": "então por que alivia?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "areia",
+   "tag": "O QUE A CIÊNCIA DIZ",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Por que **alivia?**",
+   "itens": [
+    {
+     "titulo": "Efeito no sistema nervoso",
+     "texto": "O toque e a força da manobra disparam respostas do **sistema nervoso** que podem diminuir a dor.",
+     "chip": "SN",
+     "chip_texto": "MECANISMO",
+     "icone": "pulso"
+    },
+    {
+     "titulo": "O barulho não é o remédio",
+     "texto": "Em 78 pacientes com dor no pescoço, **mais estalos não trouxeram mais melhora**.",
+     "chip": "78",
+     "chip_texto": "PACIENTES",
+     "icone": "alerta"
+    },
+    {
+     "titulo": "Uma opção entre outras",
+     "texto": "Em 47 ensaios (9.211 pessoas) com dor nas costas crônica, efeito **parecido** com outros tratamentos recomendados.",
+     "chip": "47",
+     "chip_texto": "ENSAIOS",
+     "icone": "check"
+    }
+   ],
+   "fonte_ref": "Bialosky et al., <i>Man Ther</i>, 2009 · Cleland et al., <i>J Man Manip Ther</i>, 2007 · Rubinstein et al., <i>BMJ</i>, 2019",
+   "modelo": {
+    "ilustracao": "disco_lombar",
+    "x": 300,
+    "y": 40,
+    "w": 120,
+    "h": 100,
+    "escala": 0.32,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Dor nas costas? **Vamos entender a sua.**",
+   "ficha_titulo": "AVALIAÇÃO · COLUNA",
+   "ficha_numero": "07/12",
+   "itens": [
+    "Entender **de onde vem** a sua dor",
+    "Ver se a terapia manual **faz sentido** para você",
+    "**Exercício** para manter o alívio"
+   ],
+   "palavra": "COSTAS",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Kawchuk et al., PLoS One, 2015. Ross et al., Spine, 2004. Cleland et al., J Man Manip Ther, 2007. Rubinstein et al., BMJ, 2019. Bialosky et al., Man Ther, 2009. Deweber et al., J Am Board Fam Med, 2011. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}

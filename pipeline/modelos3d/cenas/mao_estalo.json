@@ -1,0 +1,54 @@
+{
+ "nome": "mao_estalo",
+ "descricao": "Mão direita: metacarpos e falanges do indicador e do médio; articulação metacarpofalângica do médio em verde-água (o estalo dos dedos estudado na ressonância).",
+ "partes": [
+  [
+   24464,
+   "osso"
+  ],
+  [
+   24466,
+   "osso"
+  ],
+  [
+   24468,
+   "osso"
+  ],
+  [
+   24470,
+   "osso"
+  ],
+  [
+   24472,
+   "osso"
+  ],
+  [
+   24451,
+   "osso"
+  ],
+  [
+   24455,
+   "osso"
+  ],
+  [
+   24460,
+   "osso"
+  ],
+  [
+   24452,
+   "alvo"
+  ],
+  [
+   24456,
+   "osso"
+  ],
+  [
+   24461,
+   "osso"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 180,
+ "zoom": 2.2,
+ "foco_y": 0
+}
