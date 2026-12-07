@@ -148,7 +148,7 @@
       "data": "2026-12-07",
       "hora": "19:00",
       "pasta": "carrosseis/2026-12-07-estalar-as-costas-nao-coloca",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Estalar as costas não \"coloca nada no lugar\"",
       "pilar": "Mitos de tratamento",
       "angulo": "Referências sugeridas (confirmar no PubMed): O estalo é cavitação (gás) na articulação. Kawchuk et al., PLoS One 2015 (cavitação em tempo real na RM)",
@@ -157,7 +157,9 @@
       "estilo": "editorial",
       "layout": "base",
       "conceito": "A",
-      "aprovado_em": "2026-12-06"
+      "aprovado_em": "2026-12-06",
+      "media_id": "18037227245906435",
+      "publicado_em": "2026-12-07T19:01-03:00"
     },
     {
       "id": "dor-nao-e-o-mesmo",
