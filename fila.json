@@ -166,7 +166,7 @@
       "data": "2026-12-09",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-09-dor-nao-e-o-mesmo",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Dor não é o mesmo que lesão",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Educação em neurociência da dor: Louw et al., Physiother Theory Pract 2016 (revisão sistemática)",
@@ -175,7 +175,9 @@
       "estilo": "escuro",
       "layout": "base",
       "conceito": "B",
-      "aprovado_em": "2026-12-06"
+      "aprovado_em": "2026-12-06",
+      "media_id": "18360276712171986",
+      "publicado_em": "2026-12-09T12:07-03:00"
     },
     {
       "id": "agachar-com-o-joelho-passando",
