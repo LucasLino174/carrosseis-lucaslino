@@ -184,7 +184,7 @@
       "data": "2026-12-11",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-11-agachar-com-o-joelho-passando",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Agachar com o joelho passando da ponta do pé é perigoso?",
       "pilar": "Biomecânica",
       "angulo": "Referências sugeridas (confirmar no PubMed): Restringir o joelho aumenta a carga no quadril e na lombar: Fry et al., J Strength Cond Res 2003",
@@ -193,7 +193,9 @@
       "estilo": "editorial",
       "layout": "topo",
       "conceito": "A",
-      "aprovado_em": "2026-12-06"
+      "aprovado_em": "2026-12-06",
+      "media_id": "18111880322624710",
+      "publicado_em": "2026-12-11T12:07-03:00"
     },
     {
       "id": "ruptura-no-manguito-no-exame",
