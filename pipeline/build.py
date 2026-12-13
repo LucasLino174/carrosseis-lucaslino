@@ -594,11 +594,12 @@ def s_linha_do_tempo(s, c):
                    + (f'<div style="flex:1;width:2px;background:{c["line"]};margin-top:4px"></div>' if k < len(s["itens"]) - 1 else "") +
                    f'</div><div style="text-align:left"><div style="font-size:{11 if g else 9.5}px;font-weight:700;letter-spacing:2px;color:{c["accent"]}">{it.get("marco","")}</div>'
                    f'<div style="font-size:{20 if g else 14}px;font-weight:700;color:{c["strong"]};line-height:1.2;margin-top:3px">{it["titulo"]}</div>'
-                   f'<div style="font-size:{14 if g else 11.5}px;color:{c["text"]};line-height:1.4;margin-top:3px">{it.get("texto","")}</div></div></div>'
+                   f'<div style="font-size:{14 if g else 11.5}px;color:{c["text"]};line-height:1.4;margin-top:3px">{md(it.get("texto",""), c)}</div></div></div>'
                    for k, it in enumerate(s["itens"]))
     if s.get("preencher"):
         rows = f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;width:100%;padding-bottom:4px;">{rows}</div>'
-    return top_bar(c, s.get("tag", "")) + body_wrap(label(s.get("rotulo"), c) + h2(s["titulo"], c, 25, 16) + rows)
+    return top_bar(c, s.get("tag", "")) + body_wrap(label(s.get("rotulo"), c) + h2(s["titulo"], c, 25, 16) + rows
+                                                    + para(s.get("texto"), c, 8) + source(s.get("fonte_ref") or s.get("fonte"), c))
 
 def s_citacao(s, c):
     """Frase de impacto grande entre aspas, com a fonte embaixo."""

@@ -1,0 +1,6 @@
+{
+ "nome": "ombro_frontal",
+ "descricao": "Ombro direito em vista anterior 3/4: clavícula, escápula e úmero em marfim; subescapular e supraespinal em verde-água; deltoide (partes clavicular e acromial) em vermelho translúcido.",
+ "partes": [[13395,"osso"],[13322,"osso"],[23130,"osso"],[32544,"alvo"],[13414,"alvo"],[34680,"musculo"],[34682,"musculo"]],
+ "rot_x": -90, "rot_z": -20, "zoom": 2.3, "foco_y": 0.22
+}

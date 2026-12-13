@@ -1,0 +1,162 @@
+{
+ "titulo": "Parar de treinar nas férias: quanto você perde?",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Parou a academia nas férias? Calma: a força não some em uma semana.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "PAUSA",
+   "cor": "#6CC3B7",
+   "x": 250,
+   "y": 300,
+   "tamanho": 150,
+   "opacidade": 0.22
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_braco_biceps",
+   "layout": "base",
+   "fundo": "claro",
+   "escala_arte": 0.78,
+   "y_arte": -20,
+   "origem_arte": "50% 50%",
+   "tipografia": "impacto",
+   "tamanho": 38,
+   "tag": "FÉRIAS E TREINO",
+   "titulo": "Parou a academia nas férias? ==Quanto você perde==",
+   "subtitulo": "O que acontece com sua **força** e seu **fôlego** em semanas sem treino.",
+   "gancho": "no fim: o mínimo",
+   "x_arte": -70
+  },
+  {
+   "tipo": "linha_do_tempo",
+   "fundo": "areia",
+   "tag": "SEM TREINO",
+   "titulo": "O que cai **e quando**",
+   "preencher": true,
+   "itens": [
+    {
+     "marco": "ATÉ 3 SEMANAS",
+     "titulo": "A força segura",
+     "texto": "A força pode ser **mantida**; o que cai rápido nas primeiras semanas é o **fôlego**."
+    },
+    {
+     "marco": "DEPOIS DE 3 SEMANAS",
+     "titulo": "A perda acelera",
+     "texto": "Entre **5 e 16 semanas** parado, a força cai mais rápido."
+    },
+    {
+     "marco": "CERCA DE 7 SEMANAS",
+     "titulo": "14,5% menos força",
+     "texto": "Queda média em pausas de ~7 semanas (estudos com **atletas**)."
+    }
+   ],
+   "fonte_ref": "Mujika &amp; Padilla, <i>Sports Med</i>, 2000 · McMaster, 2013",
+   "modelo": {
+    "ilustracao": "perna_corredor",
+    "x": 300,
+    "y": 36,
+    "w": 120,
+    "h": 90,
+    "escala": 0.3,
+    "ox": 0,
+    "oy": -40
+   },
+   "gancho": "dá para segurar?"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "claro",
+   "disposicao": "base",
+   "tag": "O MÍNIMO",
+   "numero": "1x",
+   "unidade": "por semana",
+   "titulo": "1 treino de força por semana manteve força e músculo por até 32 semanas",
+   "texto": "Com **1 série por exercício**, desde que a **carga continue pesada**. Em idosos, pode ser preciso 2 vezes por semana e 2 a 3 séries.",
+   "fonte": "Spiering et al., <i>J Strength Cond Res</i>, 2021",
+   "modelo": {
+    "ilustracao": "real_joelho_quadriceps",
+    "x": 0,
+    "y": 40,
+    "w": 140,
+    "h": 250,
+    "escala": 0.5,
+    "ox": -40,
+    "oy": -20
+   },
+   "gancho": "e o fôlego?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "areia",
+   "tag": "NAS FÉRIAS",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Férias **sem perder tudo**",
+   "itens": [
+    {
+     "titulo": "Força: 1 treino curto",
+     "texto": "1 vez por semana, 1 série, **carga pesada** mantém força e músculo.",
+     "chip": "1x",
+     "chip_texto": "SEMANA",
+     "icone": "carga"
+    },
+    {
+     "titulo": "Fôlego: 2 sessões",
+     "texto": "2 por semana, na **mesma intensidade**, mantiveram o fôlego por até 15 semanas.",
+     "chip": "2x",
+     "chip_texto": "SEMANA",
+     "icone": "pulso"
+    },
+    {
+     "titulo": "Pausa curta, sem pânico",
+     "texto": "Até **3 semanas** parado, a força costuma se manter.",
+     "chip": "3",
+     "chip_texto": "SEMANAS",
+     "icone": "check"
+    }
+   ],
+   "fonte_ref": "Spiering, 2021 · McMaster, 2013 (atletas)",
+   "modelo": {
+    "ilustracao": "real_quadril_gluteo",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 110,
+    "escala": 0.3,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Voltou ao treino com dor? **Vamos ajustar o seu.**",
+   "ficha_titulo": "AVALIAÇÃO · TREINO",
+   "ficha_numero": "16/12",
+   "itens": [
+    "Ver onde a **força** caiu",
+    "Ajustar a **carga** da volta",
+    "Treinar **sem dor**"
+   ],
+   "palavra": "TREINO",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "McMaster et al., Sports Med, 2013. Mujika & Padilla, Sports Med, 2000. Spiering et al., J Strength Cond Res, 2021. Modelos 3D: BodyParts3D © DBCLS e HRA/HuBMAP 3D Reference Object Library, CC BY 4.0."
+  }
+ ]
+}

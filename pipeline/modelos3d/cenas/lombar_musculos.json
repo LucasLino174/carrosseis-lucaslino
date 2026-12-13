@@ -1,0 +1,78 @@
+{
+ "nome": "lombar_musculos",
+ "descricao": "Coluna lombar com sacro e pelve em 3/4 posterior: vértebras em marfim, discos verde-água claro, quadrado lombar (dos dois lados) em verde-água, psoas maior translúcido.",
+ "partes": [
+  [
+   13072,
+   "osso"
+  ],
+  [
+   13073,
+   "osso"
+  ],
+  [
+   13074,
+   "osso"
+  ],
+  [
+   13075,
+   "osso"
+  ],
+  [
+   13076,
+   "osso"
+  ],
+  [
+   16202,
+   "osso"
+  ],
+  [
+   16033,
+   "disco"
+  ],
+  [
+   16034,
+   "disco"
+  ],
+  [
+   16035,
+   "disco"
+  ],
+  [
+   16036,
+   "disco"
+  ],
+  [
+   16037,
+   "disco"
+  ],
+  [
+   16586,
+   "fantasma"
+  ],
+  [
+   16587,
+   "fantasma"
+  ],
+  [
+   22348,
+   "alvo"
+  ],
+  [
+   22349,
+   "alvo"
+  ],
+  [
+   22342,
+   "musculo"
+  ],
+  [
+   22343,
+   "musculo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 200,
+ "zoom": 2.4,
+ "foco_y": 0.03
+}

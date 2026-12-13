@@ -1,0 +1,42 @@
+{
+ "nome": "ombro_manguito",
+ "descricao": "Ombro direito em 3/4 posterolateral: escápula, clavícula e úmero em marfim; manguito rotador (supraespinal, infraespinal, redondo menor, subescapular) em verde-água; deltoide acromial translúcido.",
+ "partes": [
+  [
+   13395,
+   "osso"
+  ],
+  [
+   13322,
+   "osso"
+  ],
+  [
+   23130,
+   "osso"
+  ],
+  [
+   32544,
+   "alvo"
+  ],
+  [
+   32547,
+   "alvo"
+  ],
+  [
+   32553,
+   "alvo"
+  ],
+  [
+   13414,
+   "alvo"
+  ],
+  [
+   34682,
+   "fantasma"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 160,
+ "zoom": 2.3,
+ "foco_y": 0.22
+}

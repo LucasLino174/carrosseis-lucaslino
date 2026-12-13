@@ -1,0 +1,229 @@
+{
+ "titulo": "Travou a coluna? Repouso não é a melhor saída",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Coluna travada? Ficar deitado esperando passar não é a melhor saída.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 4,
+   "tipo": "palavra",
+   "texto": "ATIVO",
+   "cor": "#6CC3B7",
+   "x": 240,
+   "y": 372,
+   "tamanho": 120,
+   "opacidade": 0.16
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_lombar_musculos",
+   "layout": "base",
+   "fundo": "escuro",
+   "escala_arte": 0.85,
+   "y_arte": 25,
+   "origem_arte": "50% 35%",
+   "tipografia": "impacto",
+   "tamanho": 42,
+   "tag": "DOR NAS COSTAS",
+   "titulo": "Coluna travada? ==Repouso não é== a melhor saída",
+   "subtitulo": "O que fazer nas primeiras horas de **dor nas costas**.",
+   "gancho": "no fim: quando se preocupar"
+  },
+  {
+   "tipo": "comparacao",
+   "fundo": "marinho",
+   "tag": "MITO X CIÊNCIA",
+   "titulo": "\"Deita e espera **passar**\"",
+   "esquerda": {
+    "rotulo": "O MITO",
+    "itens": [
+     "Ficar de cama até a dor sumir",
+     "Só se mexer quando parar de doer",
+     "Fazer exame logo no 1º dia"
+    ]
+   },
+   "direita": {
+    "rotulo": "A CIÊNCIA",
+    "itens": [
+     "Manter-se ativo: **um pouco menos de dor**",
+     "Voltar às atividades **aos poucos**",
+     "Exame só se houver **suspeita de algo grave**"
+    ]
+   },
+   "fonte": "Dahm et al., <i>Cochrane</i>, 2010 · Oliveira et al., <i>Eur Spine J</i>, 2018",
+   "gancho": "o que dizem as diretrizes"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "escuro",
+   "disposicao": "centro",
+   "tag": "AS DIRETRIZES",
+   "numero": "15",
+   "unidade": "diretrizes clínicas",
+   "titulo": "concordam: evite o repouso na cama",
+   "texto": "Na dor aguda, orientam **voltar às atividades normais** e explicar que a dor costuma ter **boa evolução**.",
+   "fonte": "Oliveira et al., <i>Eur Spine J</i>, 2018",
+   "modelo": {
+    "ilustracao": "coluna",
+    "x": 300,
+    "y": 44,
+    "w": 120,
+    "h": 230,
+    "escala": 0.5,
+    "ox": -50,
+    "oy": -20
+   },
+   "gancho": "quanto tempo leva?"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "marinho",
+   "disposicao": "topo",
+   "tag": "A EVOLUÇÃO",
+   "titulo": "A dor costuma cair **mais da metade** em 6 semanas",
+   "rotulo": "DOR MÉDIA (0 A 100) · 11.166 PESSOAS",
+   "itens": [
+    {
+     "rotulo": "No início",
+     "valor": 52,
+     "texto": "52",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "6 semanas",
+     "valor": 23,
+     "texto": "23",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "1 ano",
+     "valor": 6,
+     "texto": "6",
+     "cor": "verde"
+    }
+   ],
+   "fonte": "da C Menezes Costa et al., <i>CMAJ</i>, 2012",
+   "gancho": "e o calor, ajuda?"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "disco_lombar",
+   "escala": 1.0,
+   "y": -90,
+   "fundo": "escuro",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "CALOR OU GELO?",
+   "titulo": "Calor local **ajuda um pouco**",
+   "texto": "A faixa térmica reduziu um pouco a dor a curto prazo; **somada a exercício**, aliviou mais. Evidência limitada, poucos estudos. Para o gelo, faltam estudos.",
+   "fonte_ref": "French et al., <i>Cochrane</i>, 2006",
+   "gancho": "o passo a passo"
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "marinho",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Travou? Faça assim",
+   "itens": [
+    {
+     "titulo": "Continue se mexendo",
+     "texto": "Caminhar e se mexer **dentro do que a dor permite**."
+    },
+    {
+     "titulo": "Volte à rotina aos poucos",
+     "texto": "As diretrizes orientam **retomar as atividades** normais."
+    },
+    {
+     "titulo": "Calor pode aliviar",
+     "texto": "Uma opção simples, com **efeito pequeno** e curto."
+    }
+   ],
+   "fonte_ref": "Dahm, 2010 · Oliveira, 2018 · French, 2006",
+   "gancho": "quando se preocupar",
+   "modelo": {
+    "ilustracao": "real_coluna_lombar",
+    "x": 320,
+    "y": 36,
+    "w": 100,
+    "h": 100,
+    "escala": 0.28,
+    "ox": -10,
+    "oy": -25
+   }
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "escuro",
+   "tag": "ATENÇÃO",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Procure **avaliação** se",
+   "itens": [
+    {
+     "titulo": "Não melhorou em 4 semanas",
+     "texto": "As diretrizes indicam **encaminhar** nesse caso.",
+     "chip": "4",
+     "chip_texto": "SEMANAS",
+     "icone": "relogio"
+    },
+    {
+     "titulo": "A dor desce para a perna",
+     "texto": "Com **formigamento ou fraqueza**, precisa ser examinada.",
+     "chip": "!",
+     "chip_texto": "NERVO",
+     "icone": "alerta"
+    },
+    {
+     "titulo": "Suspeita de algo sério",
+     "texto": "Os **sinais de alerta** são checados na avaliação.",
+     "chip": "✓",
+     "chip_texto": "TRIAGEM",
+     "icone": "check"
+    }
+   ],
+   "fonte_ref": "Oliveira et al., <i>Eur Spine J</i>, 2018",
+   "modelo": {
+    "ilustracao": "real_quadril_gluteo",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 110,
+    "escala": 0.3,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Dor nas costas que não passa? **Vamos entender a sua.**",
+   "ficha_titulo": "AVALIAÇÃO · COLUNA",
+   "ficha_numero": "18/12",
+   "itens": [
+    "Checar os **sinais de alerta**",
+    "Entender o que **piora e alivia**",
+    "Plano para **voltar a se mexer**"
+   ],
+   "palavra": "COLUNA",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Dahm et al., Cochrane Database Syst Rev, 2010. Oliveira et al., Eur Spine J, 2018. da C Menezes Costa et al., CMAJ, 2012. French et al., Cochrane Database Syst Rev, 2006. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "titulo": "Ruptura no manguito no exame, mas sem dor: é comum",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Seu exame do ombro deu ruptura no manguito? Muita gente tem isso sem dor.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 3,
+   "tipo": "palavra",
+   "texto": "LAUDO",
+   "cor": "#6CC3B7",
+   "x": 240,
+   "y": 360,
+   "tamanho": 120,
+   "opacidade": 0.16
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_ombro_manguito",
+   "layout": "topo",
+   "fundo": "escuro",
+   "deslocamento_arte": 215,
+   "escala_arte": 0.95,
+   "origem_arte": "50% 40%",
+   "tipografia": "impacto",
+   "tamanho": 40,
+   "tag": "DOR NO OMBRO",
+   "titulo": "Exame do ombro deu ==ruptura?== Muita gente tem sem dor",
+   "subtitulo": "O que o laudo do **manguito rotador** quer dizer (e o que não quer).",
+   "altura_degrade": 330,
+   "gancho": "no fim: o que fazer"
+  },
+  {
+   "tipo": "dialogo",
+   "fundo": "marinho",
+   "tag": "O LAUDO",
+   "quem_a": "Paciente diz",
+   "fala_a": "Deu ruptura no manguito. Vou ter que operar?",
+   "quem_b": "Ciência diz",
+   "fala_b": "Não necessariamente. Ruptura no manguito é **comum em quem não sente dor**, e muita gente melhora com **exercício**.",
+   "texto": "O laudo é uma peça da história, não a história toda.",
+   "fonte_ref": "Minagawa et al., <i>J Orthop</i>, 2013 · Kuhn et al., <i>J Shoulder Elbow Surg</i>, 2013",
+   "gancho": "quanta gente tem?"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "O ESTUDO",
+   "titulo": "Ruptura completa no ultrassom, **por idade**",
+   "rotulo": "664 MORADORES DE UMA VILA",
+   "itens": [
+    {
+     "rotulo": "60 a 69 anos",
+     "valor": 15.2,
+     "texto": "15,2%",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "70 a 79 anos",
+     "valor": 26.5,
+     "texto": "26,5%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "80 anos ou mais",
+     "valor": 36.6,
+     "texto": "36,6%",
+     "cor": "verde"
+    }
+   ],
+   "texto": "E o mais curioso: **65% dessas rupturas não davam sintoma** nenhum.",
+   "fonte": "Minagawa et al., <i>J Orthop</i>, 2013",
+   "gancho": "faz parte da idade?"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "marinho",
+   "disposicao": "centro",
+   "tag": "COM A IDADE",
+   "numero": "62%",
+   "unidade": "aos 80 anos ou mais",
+   "anel": 62,
+   "titulo": "têm alguma alteração no manguito",
+   "texto": "Até os 20 anos, eram **9,7%**. Revisão com 30 estudos e 6.112 ombros: o desgaste do manguito faz parte do **envelhecimento normal**.",
+   "fonte": "Teunis et al., <i>J Shoulder Elbow Surg</i>, 2014",
+   "modelo": {
+    "ilustracao": "real_braco_biceps",
+    "x": 290,
+    "y": 40,
+    "w": 130,
+    "h": 200,
+    "escala": 0.5,
+    "ox": -20,
+    "oy": -40
+   },
+   "gancho": "então o que dói?"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "real_ombro_frontal",
+   "escala": 0.72,
+   "y": -95,
+   "fundo": "escuro",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "O QUE ISSO QUER DIZER",
+   "titulo": "O exame **não mede** a sua dor",
+   "texto": "Em ombros **sem dor**, ruptura completa apareceu em 11% a 17% da população no ultrassom. Por isso o exame é lido junto com a sua história e a avaliação. (Estudos com certeza baixa.)",
+   "fonte_ref": "Teunis et al., 2014 · Sanders et al., <i>JOSPT</i>, 2025",
+   "gancho": "e se doer?",
+   "x": 40,
+   "origem": "50% 35%"
+  },
+  {
+   "tipo": "linha_do_tempo",
+   "fundo": "marinho",
+   "tag": "COM EXERCÍCIO",
+   "titulo": "452 pessoas com ruptura completa **fizeram fisioterapia**",
+   "preencher": true,
+   "itens": [
+    {
+     "marco": "SEMANA 6",
+     "titulo": "Já melhoravam",
+     "texto": "Dor e função **melhores** nos questionários."
+    },
+    {
+     "marco": "SEMANA 12",
+     "titulo": "Melhora continuou",
+     "texto": "Quem quis operar decidiu, em geral, **até aqui**."
+    },
+    {
+     "marco": "2 ANOS",
+     "titulo": "Cerca de 75% sem cirurgia",
+     "texto": "**Menos de 25%** escolheram operar."
+    }
+   ],
+   "fonte_ref": "Kuhn et al., <i>J Shoulder Elbow Surg</i>, 2013",
+   "gancho": "na prática"
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "NA PRÁTICA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Recebeu esse laudo? Lembre disto",
+   "itens": [
+    {
+     "titulo": "Laudo não é sentença",
+     "texto": "Ruptura no manguito é **comum sem dor**, ainda mais depois dos 60."
+    },
+    {
+     "titulo": "Exercício vem antes",
+     "texto": "No estudo, **cerca de 75%** não precisaram de cirurgia em 2 anos."
+    },
+    {
+     "titulo": "Avaliação decide",
+     "texto": "Força, movimento e dor contam **mais que a imagem** sozinha."
+    }
+   ],
+   "texto": "Os números de cirurgia valem para rupturas sem trauma.",
+   "fonte_ref": "Minagawa, 2013 · Teunis, 2014 · Kuhn, 2013",
+   "modelo": {
+    "ilustracao": "braco",
+    "x": 300,
+    "y": 36,
+    "w": 120,
+    "h": 110,
+    "escala": 0.4,
+    "ox": -20,
+    "oy": -30
+   },
+   "gancho": "último: sua avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Laudo do ombro na mão? **Vamos entender o seu.**",
+   "ficha_titulo": "AVALIAÇÃO · OMBRO",
+   "ficha_numero": "14/12",
+   "itens": [
+    "Ler o seu **laudo** com calma",
+    "Testar **força e movimento** do ombro",
+    "Plano de **exercício** com progressão"
+   ],
+   "palavra": "OMBRO",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Minagawa et al., J Orthop, 2013. Teunis et al., J Shoulder Elbow Surg, 2014. Sanders et al., J Orthop Sports Phys Ther, 2025. Kuhn et al., J Shoulder Elbow Surg, 2013. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}
