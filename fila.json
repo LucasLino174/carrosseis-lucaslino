@@ -202,7 +202,7 @@
       "data": "2026-12-14",
       "hora": "19:00",
       "pasta": "carrosseis/2026-12-14-ruptura-no-manguito-no-exame",
-      "status": "rascunho",
+      "status": "aprovado",
       "tema": "Ruptura no manguito no exame, mas sem dor: é comum",
       "pilar": "Ortopedia",
       "angulo": "Referências sugeridas (confirmar no PubMed): Rupturas assintomáticas aumentam com a idade: Minagawa et al., J Orthop 2013; Sher et al., JBJS 1995",
@@ -211,14 +211,15 @@
       "estilo": "escuro",
       "layout": "topo",
       "conceito": "B",
-      "rascunho_em": "2026-12-13"
+      "rascunho_em": "2026-12-13",
+      "aprovado_em": "2026-12-13"
     },
     {
       "id": "parar-de-treinar-nas-ferias",
       "data": "2026-12-16",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-16-parar-de-treinar-nas-ferias",
-      "status": "rascunho",
+      "status": "aprovado",
       "tema": "Parar de treinar nas férias: quanto você perde?",
       "pilar": "Treino e força",
       "angulo": "Referências sugeridas (confirmar no PubMed): Destreino: Mujika e Padilla, Sports Med 2000",
@@ -228,14 +229,15 @@
       "estilo": "editorial",
       "layout": "base",
       "conceito": "A",
-      "rascunho_em": "2026-12-13"
+      "rascunho_em": "2026-12-13",
+      "aprovado_em": "2026-12-13"
     },
     {
       "id": "travou-a-coluna-repouso-nao",
       "data": "2026-12-18",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-18-travou-a-coluna-repouso-nao",
-      "status": "rascunho",
+      "status": "aprovado",
       "tema": "Travou a coluna? Repouso não é a melhor saída",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Manter-se ativo é melhor que repouso: Dahm et al., Cochrane 2010; diretrizes de lombalgia",
@@ -244,7 +246,8 @@
       "estilo": "escuro",
       "layout": "base",
       "conceito": "B",
-      "rascunho_em": "2026-12-13"
+      "rascunho_em": "2026-12-13",
+      "aprovado_em": "2026-12-13"
     },
     {
       "id": "sono-ruim-aumenta-a-dor",
