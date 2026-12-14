@@ -202,7 +202,7 @@
       "data": "2026-12-14",
       "hora": "19:00",
       "pasta": "carrosseis/2026-12-14-ruptura-no-manguito-no-exame",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Ruptura no manguito no exame, mas sem dor: é comum",
       "pilar": "Ortopedia",
       "angulo": "Referências sugeridas (confirmar no PubMed): Rupturas assintomáticas aumentam com a idade: Minagawa et al., J Orthop 2013; Sher et al., JBJS 1995",
@@ -212,7 +212,8 @@
       "layout": "topo",
       "conceito": "B",
       "rascunho_em": "2026-12-13",
-      "aprovado_em": "2026-12-13"
+      "aprovado_em": "2026-12-13",
+      "media_id": "18085989308547208"
     },
     {
       "id": "parar-de-treinar-nas-ferias",
