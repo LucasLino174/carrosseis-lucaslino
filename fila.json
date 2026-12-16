@@ -220,7 +220,7 @@
       "data": "2026-12-16",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-16-parar-de-treinar-nas-ferias",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Parar de treinar nas férias: quanto você perde?",
       "pilar": "Treino e força",
       "angulo": "Referências sugeridas (confirmar no PubMed): Destreino: Mujika e Padilla, Sports Med 2000",
@@ -231,7 +231,8 @@
       "layout": "base",
       "conceito": "A",
       "rascunho_em": "2026-12-13",
-      "aprovado_em": "2026-12-13"
+      "aprovado_em": "2026-12-13",
+      "media_id": "18116055314265002"
     },
     {
       "id": "travou-a-coluna-repouso-nao",
