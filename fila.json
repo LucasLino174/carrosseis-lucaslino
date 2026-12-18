@@ -239,7 +239,7 @@
       "data": "2026-12-18",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-18-travou-a-coluna-repouso-nao",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Travou a coluna? Repouso não é a melhor saída",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Manter-se ativo é melhor que repouso: Dahm et al., Cochrane 2010; diretrizes de lombalgia",
@@ -249,7 +249,9 @@
       "layout": "base",
       "conceito": "B",
       "rascunho_em": "2026-12-13",
-      "aprovado_em": "2026-12-13"
+      "aprovado_em": "2026-12-13",
+      "media_id": "18030872156923881",
+      "publicado_em": "2026-12-18"
     },
     {
       "id": "sono-ruim-aumenta-a-dor",
