@@ -1,0 +1,147 @@
+{
+ "titulo": "Sono ruim aumenta a dor (e a dor piora o sono)",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Dormiu mal? A dor pesa mais.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "SONO",
+   "cor": "#6CC3B7",
+   "x": 250,
+   "y": 300,
+   "tamanho": 170,
+   "opacidade": 0.22
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_cerebro_sono",
+   "layout": "topo",
+   "deslocamento_arte": 110,
+   "fundo": "claro",
+   "escala_arte": 0.95,
+   "tipografia": "impacto",
+   "tamanho": 42,
+   "tag": "SONO E DOR",
+   "titulo": "Dormiu mal? ==A dor pesa mais==",
+   "subtitulo": "Sono e dor andam juntos. A ciência mostra **quem puxa quem**.",
+   "gancho": "no fim: o que ajuda"
+  },
+  {
+   "tipo": "dialogo",
+   "fundo": "areia",
+   "disposicao": "centro",
+   "tag": "CONVERSA",
+   "quem_a": "Paciente diz",
+   "fala_a": "Não durmo por causa da dor.",
+   "quem_b": "Ciência diz",
+   "fala_b": "Acontece, mas o caminho mais forte é o contrário: **dormir mal prevê mais dor**.",
+   "texto": "Sono e dor se influenciam nos dois sentidos. O sono ruim também enfraquece o **freio natural da dor**.",
+   "fonte": "Finan et al., <i>J Pain</i>, 2013",
+   "modelo": {
+    "ilustracao": "coluna",
+    "x": 10,
+    "y": 350,
+    "w": 110,
+    "h": 120,
+    "escala": 0.32,
+    "ox": -30,
+    "oy": -20
+   },
+   "gancho": "quanto pesa?"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "claro",
+   "disposicao": "base",
+   "tag": "O NÚMERO",
+   "numero": "2 a 3x",
+   "unidade": "mais risco",
+   "titulo": "de surgir uma dor quando o sono piora",
+   "texto": "Em 16 estudos com cerca de **61 mil pessoas**. São estudos de associação: mostram o risco, mas não provam a causa sozinhos.",
+   "fonte": "Afolalu et al., <i>Sleep Med Rev</i>, 2018",
+   "modelo": {
+    "ilustracao": "disco_lombar",
+    "x": 0,
+    "y": 40,
+    "w": 150,
+    "h": 200,
+    "escala": 0.45,
+    "ox": -40,
+    "oy": -20
+   },
+   "gancho": "e tratar o sono?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "areia",
+   "tag": "O QUE AJUDA",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Cuidar do sono **faz parte**",
+   "itens": [
+    {
+     "titulo": "Tratar a insônia",
+     "texto": "Com terapia para insônia (TCC-I), **81%** de chance de dormir melhor.",
+     "chip": "81%",
+     "chip_texto": "SONO",
+     "icone": "lua"
+    },
+    {
+     "titulo": "Na dor, efeito pequeno",
+     "texto": "A dor caiu **um pouco**: ajuda, mas não resolve sozinho.",
+     "chip": "58%",
+     "chip_texto": "DOR",
+     "icone": "pulso"
+    },
+    {
+     "titulo": "Sono melhor, corpo melhor",
+     "texto": "Dormir melhor andou junto com **melhor função física**.",
+     "chip": "+",
+     "chip_texto": "FUNÇÃO",
+     "icone": "check"
+    }
+   ],
+   "fonte_ref": "Selvanathan, 2021 · Afolalu, 2018",
+   "modelo": {
+    "ilustracao": "real_cervical_pescoco",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 110,
+    "escala": 0.3,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Dor que tira o seu sono? **Vamos entender a sua.**",
+   "ficha_titulo": "AVALIAÇÃO · SONO E DOR",
+   "ficha_numero": "21/12",
+   "itens": [
+    "Ver como **dor e sono** se afetam",
+    "Entender o que **piora e alivia**",
+    "Plano para **voltar a se mexer**"
+   ],
+   "palavra": "SONO",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Finan et al., J Pain, 2013. Afolalu et al., Sleep Med Rev, 2018. Selvanathan et al., Sleep Med Rev, 2021. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}

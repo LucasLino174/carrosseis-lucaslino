@@ -1,0 +1,227 @@
+{
+ "titulo": "Horas de carro ou avião nas festas: como chegar sem dor",
+ "estilo": "escuro",
+ "textura": true,
+ "legenda": "Horas de carro ou avião? Chegue sem dor nas costas.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 5,
+   "tipo": "palavra",
+   "texto": "MEXA",
+   "cor": "#6CC3B7",
+   "x": 240,
+   "y": 372,
+   "tamanho": 130,
+   "opacidade": 0.16
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "real_cervical_pescoco",
+   "layout": "topo",
+   "deslocamento_arte": 235,
+   "fundo": "escuro",
+   "escala_arte": 0.9,
+   "tipografia": "impacto",
+   "tamanho": 40,
+   "tag": "VIAGEM DE FIM DE ANO",
+   "titulo": "Horas de carro ou avião? ==Chegue sem dor==",
+   "subtitulo": "O que os estudos mostram sobre **pausas** e **posição** para quem passa horas sentado.",
+   "gancho": "no fim: seu checklist"
+  },
+  {
+   "tipo": "dialogo",
+   "fundo": "marinho",
+   "disposicao": "centro",
+   "tag": "CONVERSA",
+   "quem_a": "Paciente diz",
+   "fala_a": "Vou direto, sem parar, pra chegar logo.",
+   "quem_b": "Ciência diz",
+   "fala_b": "Quem fazia **pausas ativas** teve menos dor no pescoço e nas costas.",
+   "texto": "Estudo com quem trabalha **sentado**; na viagem, a lógica é parecida.",
+   "fonte": "Waongenngarm et al., <i>Scand J Work Environ Health</i>, 2021",
+   "modelo": {
+    "ilustracao": "real_lombar_musculos",
+    "x": 0,
+    "y": 372,
+    "w": 110,
+    "h": 100,
+    "escala": 0.26,
+    "ox": -20,
+    "oy": -25
+   },
+   "gancho": "quanto menos dor?"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "escuro",
+   "disposicao": "topo",
+   "tag": "O ESTUDO",
+   "titulo": "Pausar e mudar de posição: **menos dor nova na lombar**",
+   "rotulo": "DOR LOMBAR NOVA EM 6 MESES · 193 PESSOAS",
+   "itens": [
+    {
+     "rotulo": "Sem pausas",
+     "valor": 33,
+     "texto": "33%",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "Pausas ativas",
+     "valor": 9,
+     "texto": "9%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Mudar de posição",
+     "valor": 7,
+     "texto": "7%",
+     "cor": "verde"
+    }
+   ],
+   "fonte": "Waongenngarm et al., <i>Scand J Work Environ Health</i>, 2021",
+   "gancho": "e se já dói?"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "marinho",
+   "disposicao": "base",
+   "tag": "SE JÁ DÓI",
+   "numero": "1 mês",
+   "unidade": "para melhorar",
+   "titulo": "com pausas, a dor passou em 1 mês; sem elas, em 2",
+   "texto": "E voltou menos: em **21%** de quem fazia pausas, contra **44%**. No pescoço, dor nova: 17% com pausas x 44% sem.",
+   "fonte": "Akkarakittichoke, 2021 · Waongenngarm, 2021",
+   "modelo": {
+    "ilustracao": "real_coluna_lombar",
+    "x": 300,
+    "y": 40,
+    "w": 120,
+    "h": 150,
+    "escala": 0.34,
+    "ox": -20,
+    "oy": -25
+   },
+   "gancho": "que pausa fazer?"
+  },
+  {
+   "tipo": "arte",
+   "ilustracao": "real_quadril_gluteo",
+   "escala": 0.8,
+   "y": -170,
+   "fundo": "escuro",
+   "tipografia": "serifa",
+   "tamanho": 32,
+   "tag": "A PAUSA",
+   "titulo": "Pausa de **2 a 10 minutos**",
+   "texto": "Alongar, fortalecer e se mexer aliviaram o desconforto de quem fica muito sentado em **4 de 6 estudos**, mais que descansar parado. Evidência limitada: estudos pequenos.",
+   "fonte_ref": "Zeng et al., <i>BMC Public Health</i>, 2026",
+   "gancho": "o passo a passo"
+  },
+  {
+   "tipo": "numeros",
+   "fundo": "marinho",
+   "disposicao": "topo",
+   "tag": "NA ESTRADA",
+   "tipografia": "impacto",
+   "tamanho": 30,
+   "preencher": true,
+   "titulo": "Na viagem, faça assim",
+   "itens": [
+    {
+     "titulo": "Pare e saia do carro",
+     "texto": "**Pausas ativas** reduziram dor nova nas costas e no pescoço."
+    },
+    {
+     "titulo": "Mude de posição no banco",
+     "texto": "Variar a postura **também protegeu**, tanto quanto as pausas."
+    },
+    {
+     "titulo": "Nas paradas, se mexa",
+     "texto": "Alongar e fortalecer por **alguns minutos** foi melhor que só descansar."
+    }
+   ],
+   "fonte_ref": "Waongenngarm, 2021 · Zeng, 2026",
+   "modelo": {
+    "ilustracao": "braco",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 110,
+    "escala": 0.3,
+    "ox": -10,
+    "oy": -20
+   },
+   "gancho": "e no avião?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "escuro",
+   "tag": "NO AVIÃO",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Voo longo e **trombose**",
+   "itens": [
+    {
+     "titulo": "Voos de 4 horas ou mais",
+     "texto": "Risco de trombose na perna cerca de **3 vezes maior** depois.",
+     "chip": "3x",
+     "chip_texto": "RISCO",
+     "icone": "relogio"
+    },
+    {
+     "titulo": "Mas segue raro",
+     "texto": "**1 caso a cada 4.656 voos longos**, mais nas 2 semanas seguintes.",
+     "chip": "1",
+     "chip_texto": "EM 4.656",
+     "icone": "check"
+    },
+    {
+     "titulo": "Quem tem mais risco",
+     "texto": "Anticoncepcional, **muito alto, baixo ou acima do peso**: fale com seu médico.",
+     "chip": "!",
+     "chip_texto": "ATENÇÃO",
+     "icone": "alerta"
+    }
+   ],
+   "fonte_ref": "Kuipers et al., <i>PLoS Med</i>, 2007",
+   "modelo": {
+    "ilustracao": "perna_corredor",
+    "x": 300,
+    "y": 36,
+    "w": 120,
+    "h": 110,
+    "escala": 0.3,
+    "ox": 0,
+    "oy": -40
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SUA VEZ",
+   "titulo": "Voltou da viagem com dor? **Vamos entender a sua.**",
+   "ficha_titulo": "AVALIAÇÃO · COLUNA",
+   "ficha_numero": "23/12",
+   "itens": [
+    "Ver onde a **dor** começou",
+    "Ajustar **pausas e posição**",
+    "Plano para **voltar a se mexer**"
+   ],
+   "palavra": "VIAGEM",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Waongenngarm et al., Scand J Work Environ Health, 2021. Akkarakittichoke et al., Musculoskelet Sci Pract, 2021. Zeng et al., BMC Public Health, 2026. Kuipers et al., PLoS Med, 2007. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}

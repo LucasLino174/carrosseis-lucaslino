@@ -1,0 +1,71 @@
+{
+ "nome": "cervical_pescoco",
+ "descricao": "Coluna cervical (C1-C7) em 3/4 posterolateral: vértebras em marfim, discos cervicais em verde-água, esplênio da cabeça e levantador da escápula em vermelho translúcido.",
+ "partes": [
+  [
+   12519,
+   "osso"
+  ],
+  [
+   12520,
+   "osso"
+  ],
+  [
+   12521,
+   "osso"
+  ],
+  [
+   12522,
+   "osso"
+  ],
+  [
+   12523,
+   "osso"
+  ],
+  [
+   12524,
+   "osso"
+  ],
+  [
+   12525,
+   "osso"
+  ],
+  [
+   25058,
+   "alvo"
+  ],
+  [
+   13896,
+   "alvo"
+  ],
+  [
+   13897,
+   "alvo"
+  ],
+  [
+   13898,
+   "alvo"
+  ],
+  [
+   13899,
+   "alvo"
+  ],
+  [
+   13900,
+   "alvo"
+  ],
+  [
+   22728,
+   "musculo"
+  ],
+  [
+   32540,
+   "musculo"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 55,
+ "zoom": 2.6,
+ "foco_y": 0.0,
+ "foco_x": 0.0
+}

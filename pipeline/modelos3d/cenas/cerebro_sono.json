@@ -1,0 +1,111 @@
+{
+ "nome": "cerebro_sono",
+ "descricao": "Cérebro em 3/4 com o hemisfério translúcido: tálamos (centro de passagem da dor, ligado também ao sono) em verde-água, ponte, bulbo e cerebelo em marfim.",
+ "partes": [
+  [
+   72653,
+   "fantasma"
+  ],
+  [
+   72655,
+   "fantasma"
+  ],
+  [
+   72661,
+   "fantasma"
+  ],
+  [
+   72665,
+   "fantasma"
+  ],
+  [
+   72667,
+   "fantasma"
+  ],
+  [
+   72669,
+   "fantasma"
+  ],
+  [
+   72685,
+   "fantasma"
+  ],
+  [
+   72687,
+   "fantasma"
+  ],
+  [
+   72689,
+   "fantasma"
+  ],
+  [
+   72701,
+   "fantasma"
+  ],
+  [
+   72705,
+   "fantasma"
+  ],
+  [
+   72717,
+   "fantasma"
+  ],
+  [
+   72800,
+   "fantasma"
+  ],
+  [
+   72804,
+   "fantasma"
+  ],
+  [
+   72975,
+   "fantasma"
+  ],
+  [
+   72977,
+   "fantasma"
+  ],
+  [
+   67944,
+   "fantasma"
+  ],
+  [
+   67943,
+   "fantasma"
+  ],
+  [
+   62004,
+   "fantasma"
+  ],
+  [
+   258714,
+   "fantasma"
+  ],
+  [
+   258714,
+   "alvo"
+  ],
+  [
+   258716,
+   "alvo"
+  ],
+  [
+   67943,
+   "osso"
+  ],
+  [
+   62004,
+   "osso"
+  ],
+  [
+   67944,
+   "osso"
+  ]
+ ],
+ "rot_x": -90,
+ "rot_z": 120,
+ "zoom": 3.0,
+ "foco_y": 0.0,
+ "foco_x": 0.0
+}

@@ -1,0 +1,154 @@
+{
+ "titulo": "Natal: o movimento é o melhor presente",
+ "estilo": "editorial",
+ "textura": false,
+ "legenda": "Neste Natal, dê movimento de presente.",
+ "fio": {
+  "y": 481,
+  "amp": 7,
+  "periodo": 280,
+  "duplo": true,
+  "espessura": 2.4
+ },
+ "panoramicas": [
+  {
+   "de": 2,
+   "tipo": "palavra",
+   "texto": "PASSOS",
+   "cor": "#6CC3B7",
+   "x": 220,
+   "y": 300,
+   "tamanho": 150,
+   "opacidade": 0.22
+  }
+ ],
+ "slides": [
+  {
+   "tipo": "capa",
+   "ilustracao": "perna_corredor",
+   "layout": "base",
+   "fundo": "claro",
+   "escala_arte": 0.7,
+   "y_arte": -110,
+   "tipografia": "impacto",
+   "tamanho": 40,
+   "tag": "FELIZ NATAL",
+   "titulo": "Neste Natal, ==dê movimento== de presente",
+   "subtitulo": "Para você e para quem você ama: o que a ciência diz sobre **se mexer**.",
+   "gancho": "no fim: o seu presente"
+  },
+  {
+   "tipo": "dado",
+   "fundo": "areia",
+   "disposicao": "base",
+   "tag": "A META DA OMS",
+   "numero": "150",
+   "unidade": "a 300 min por semana",
+   "titulo": "de atividade moderada para adultos",
+   "texto": "Mas a mensagem principal é outra: **um pouco é melhor que nada**, e mais é melhor ainda. Força muscular e menos tempo sentado também entram.",
+   "fonte": "Bull et al., <i>Br J Sports Med</i>, 2020",
+   "modelo": {
+    "ilustracao": "real_braco_biceps",
+    "x": 300,
+    "y": 40,
+    "w": 120,
+    "h": 200,
+    "escala": 0.42,
+    "ox": -30,
+    "oy": -20
+   },
+   "gancho": "e os passos?"
+  },
+  {
+   "tipo": "barras",
+   "fundo": "claro",
+   "disposicao": "topo",
+   "tag": "OS PASSOS",
+   "titulo": "Mais passos, **menor risco**",
+   "rotulo": "RISCO DE MORTE · 47.471 ADULTOS",
+   "itens": [
+    {
+     "rotulo": "~3.500 passos",
+     "valor": 100,
+     "texto": "base",
+     "cor": "neutro"
+    },
+    {
+     "rotulo": "~5.800 passos",
+     "valor": 60,
+     "texto": "-40%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "~10.900 passos",
+     "valor": 47,
+     "texto": "-53%",
+     "cor": "verde"
+    }
+   ],
+   "fonte": "Paluch et al., <i>Lancet Public Health</i>, 2022",
+   "gancho": "quanto basta?"
+  },
+  {
+   "tipo": "cartoes",
+   "fundo": "areia",
+   "tag": "QUANTO BASTA",
+   "tipografia": "impacto",
+   "tamanho": 28,
+   "escada": false,
+   "preencher": true,
+   "titulo": "Não precisa de **10 mil**",
+   "itens": [
+    {
+     "titulo": "60 anos ou mais",
+     "texto": "O benefício cresceu até **6 a 8 mil passos** por dia e depois estabilizou.",
+     "chip": "6-8 mil",
+     "chip_texto": "PASSOS",
+     "icone": "pessoa"
+    },
+    {
+     "titulo": "Menos de 60 anos",
+     "texto": "O benefício cresceu até **8 a 10 mil passos** por dia.",
+     "chip": "8-10 mil",
+     "chip_texto": "PASSOS",
+     "icone": "corrida"
+    },
+    {
+     "titulo": "Comece de onde está",
+     "texto": "**Um pouco é melhor que nada**: a caminhada em família depois da ceia já conta.",
+     "chip": "+",
+     "chip_texto": "HOJE",
+     "icone": "coracao"
+    }
+   ],
+   "fonte_ref": "Paluch, 2022 · Bull, 2020 (OMS)",
+   "modelo": {
+    "ilustracao": "real_joelho_quadriceps",
+    "x": 310,
+    "y": 36,
+    "w": 110,
+    "h": 150,
+    "escala": 0.34,
+    "ox": -20,
+    "oy": -20
+   },
+   "gancho": "falta 1: avaliação"
+  },
+  {
+   "tipo": "convite",
+   "tag": "SEU PRESENTE",
+   "titulo": "Quer se mexer sem dor em 2027? **Vamos planejar.**",
+   "ficha_titulo": "AVALIAÇÃO · MOVIMENTO",
+   "ficha_numero": "25/12",
+   "itens": [
+    "Ver o que **limita** seu movimento",
+    "Plano de **força e caminhada**",
+    "Começar **no seu ritmo**"
+   ],
+   "palavra": "PRESENTE",
+   "instrucao_depois": "no direct que eu te explico como funciona a avaliação.",
+   "credencial": "Fisioterapeuta",
+   "referencias": "Bull et al., Br J Sports Med, 2020. Paluch et al., Lancet Public Health, 2022. Modelos 3D: BodyParts3D © DBCLS, CC BY 4.0."
+  }
+ ]
+}
