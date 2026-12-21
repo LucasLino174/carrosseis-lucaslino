@@ -258,7 +258,7 @@
       "data": "2026-12-21",
       "hora": "19:00",
       "pasta": "carrosseis/2026-12-21-sono-ruim-aumenta-a-dor",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Sono ruim aumenta a dor (e a dor piora o sono)",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Finan et al., J Pain 2013 (revisão)",
@@ -268,7 +268,8 @@
       "layout": "topo",
       "conceito": "A",
       "rascunho_em": "2026-12-20",
-      "aprovado_em": "2026-12-20"
+      "aprovado_em": "2026-12-20",
+      "media_id": "18187091692426715"
     },
     {
       "id": "horas-de-carro-ou-aviao",
