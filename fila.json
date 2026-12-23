@@ -276,7 +276,7 @@
       "data": "2026-12-23",
       "hora": "12:00",
       "pasta": "carrosseis/2026-12-23-horas-de-carro-ou-aviao",
-      "status": "aprovado",
+      "status": "publicado",
       "tema": "Horas de carro ou avião nas festas: como chegar sem dor",
       "pilar": "Dor e coluna",
       "angulo": "Referências sugeridas (confirmar no PubMed): Pausas e variação de posição; buscar no PubMed evidência sobre pausas ativas/comportamento sedentário e dor",
@@ -287,7 +287,8 @@
       "layout": "topo",
       "conceito": "B",
       "rascunho_em": "2026-12-20",
-      "aprovado_em": "2026-12-20"
+      "aprovado_em": "2026-12-20",
+      "media_id": "17929862418530579"
     },
     {
       "id": "natal-o-movimento-e-o",
